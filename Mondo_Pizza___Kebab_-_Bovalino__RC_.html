@@ -1,0 +1,1389 @@
+<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mondo Pizza & Kebab | Pizzeria, Kebabberia & Paninoteca a Bovalino (RC)</title>
+    <meta name="description" content="Mondo Pizza & Kebab a Bovalino (RC) - Via Giuseppe Garibaldi 222C. Pizze artigianali, kebab, panini, fritti e menu bambini. Valutazione 4,9 stelle su Google. Aperto dalle 18:00.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Oswald (Street-Food Gourmet) & Plus Jakarta Sans (Leggibilità moderna) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@700&family=Oswald:wght@500;600;700&family=Pacifico&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['Oswald', 'sans-serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        slateboard: {
+                            950: '#121212',
+                            900: '#1A1A1A',
+                            800: '#242428',
+                            700: '#323238',
+                        },
+                        ember: {
+                            500: '#EF4444',
+                            600: '#E63946',
+                            700: '#B91C1C',
+                        },
+                        amberwarm: {
+                            400: '#FFB703',
+                            500: '#F59E0B',
+                            600: '#D97706',
+                        },
+                        cream: '#F9FAFB'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Nasconde scrollbar orizzontale nei filtri su mobile mantenendo lo scorrimento fluido */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-slateboard-950 text-cream font-sans antialiased selection:bg-ember-600 selection:text-white">
+
+    <!-- ==================== NAVBAR FISSA ==================== -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-slateboard-950/95 backdrop-blur-md border-b border-zinc-800/90 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo Ufficiale Vettoriale identico all'insegna -->
+                <a href="#" class="flex items-center group py-1" aria-label="Mondo Pizza & Kebab Home">
+                    <svg viewBox="0 0 435 92" class="h-11 sm:h-13 w-auto drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)] group-hover:scale-[1.02] transition-transform" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <radialGradient id="navPizzaRed" cx="42%" cy="32%" r="68%">
+                                <stop offset="0%" stop-color="#FF5E2B"/>
+                                <stop offset="48%" stop-color="#E62419"/>
+                                <stop offset="100%" stop-color="#990F0B"/>
+                            </radialGradient>
+                            <linearGradient id="navBasilGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#65D649"/>
+                                <stop offset="100%" stop-color="#1E7E22"/>
+                            </linearGradient>
+                        </defs>
+
+                        <!-- Scritta geometrica arrotondata "MOND" (bianca per contrasto perfetto su sfondo scuro) -->
+                        <g fill="#FFFFFF" stroke="#09090B" stroke-width="3" paint-order="stroke">
+                            <!-- M -->
+                            <path d="M12 63 V40 C12 28 28 28 28 40 V63 H36 V40 C36 28 52 28 52 40 V63 H60 V39 C60 22 40 20 32 30 C24 20 4 22 4 39 V63 Z"/>
+                            <!-- O -->
+                            <path fill-rule="evenodd" d="M84 26 C97 26 105 34 105 45 C105 56 97 64 84 64 C71 64 63 56 63 45 C63 34 71 26 84 26 Z M84 34 C76 34 72 39 72 45 C72 51 76 56 84 56 C92 56 96 51 96 45 C96 39 92 34 84 34 Z"/>
+                            <!-- N leggermente inclinata -->
+                            <path d="M109 63 L113 38 C115 24 139 24 137 38 L133 63 H124 L128 39 C129 33 122 33 121 39 L117 63 Z"/>
+                            <!-- D -->
+                            <path fill-rule="evenodd" d="M143 27 H159 C172 27 180 34 180 45 C180 56 172 63 159 63 H143 Z M152 35 V55 H159 C166 55 171 51 171 45 C171 39 166 35 159 35 Z"/>
+                        </g>
+
+                        <!-- Cerchio Pizza (sostituisce la 'O' finale di MONDO) -->
+                        <g transform="translate(215, 45)">
+                            <circle r="33" fill="#09090B"/>
+                            <circle r="29" fill="none" stroke="#F4F4F5" stroke-width="2"/>
+                            <circle r="27" fill="url(#navPizzaRed)"/>
+                            <!-- Riflesso lucido in alto -->
+                            <ellipse cx="-6" cy="-14" rx="14" ry="6" fill="#FFFFFF" fill-opacity="0.16" transform="rotate(-15 -6 -14)"/>
+
+                            <!-- Foglia verde di basilico in alto -->
+                            <g transform="translate(-4, -18) rotate(-18)">
+                                <path d="M-12 4 C-8 -6, 6 -7, 13 1 C6 7, -6 8, -12 4 Z" fill="url(#navBasilGreen)" stroke="#09090B" stroke-width="1.8"/>
+                                <path d="M-10 3 Q0 1 11 1" stroke="#A7F3D0" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+                            </g>
+
+                            <!-- Scritta corsiva "Pizza" sporgente con doppio bordo nero e bianco -->
+                            <g transform="rotate(-8)">
+                                <text x="0" y="13" text-anchor="middle" font-family="'Pacifico', cursive" font-size="29" fill="#FFFFFF" stroke="#09090B" stroke-width="6.5" stroke-linejoin="round" paint-order="stroke">Pizza</text>
+                            </g>
+                        </g>
+
+                        <!-- Badge tondo rosso "&" in alto a destra sopra il cerchio -->
+                        <g transform="translate(248, 17)">
+                            <circle r="11" fill="#09090B"/>
+                            <circle r="9.2" fill="#E62419" stroke="#FFFFFF" stroke-width="1.3"/>
+                            <text x="0" y="4.2" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="12.5" fill="#FFFFFF">&amp;</text>
+                        </g>
+
+                        <!-- Scritta "KEBAB" bold sans-serif inclinata (italic) -->
+                        <g transform="translate(256, 62) skewX(-12)">
+                            <text x="0" y="0" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-size="40" letter-spacing="-1.2" fill="#FFFFFF" stroke="#09090B" stroke-width="4" stroke-linejoin="round" paint-order="stroke">KEBAB</text>
+                        </g>
+                    </svg>
+                </a>
+
+                <!-- Link Navigazione Desktop -->
+                <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold text-zinc-300">
+                    <a href="#il-locale" class="hover:text-amberwarm-400 transition-colors py-2">Il Locale</a>
+                    <a href="#menu" class="hover:text-amberwarm-400 transition-colors py-2">Menù Completo</a>
+                    <a href="#recensioni" class="hover:text-amberwarm-400 transition-colors py-2">Recensioni</a>
+                    <a href="#dove-siamo" class="hover:text-amberwarm-400 transition-colors py-2">Dove Siamo & Orari</a>
+                </nav>
+
+                <!-- Bottone Chiamata Rapida + Menu Mobile -->
+                <div class="flex items-center gap-3">
+                    <a href="tel:+393204812753" class="inline-flex items-center gap-2.5 px-4 sm:px-5 py-2.5 sm:py-3 rounded-xl bg-ember-600 hover:bg-ember-500 text-white text-xs sm:text-sm font-bold shadow-lg shadow-ember-700/30 transition-all hover:-translate-y-0.5">
+                        <i class="fa-solid fa-phone"></i>
+                        <span class="hidden sm:inline">Chiama:</span>
+                        <span>320 481 2753</span>
+                    </a>
+
+                    <!-- Hamburger Mobile -->
+                    <button id="mobile-menu-btn" aria-label="Apri menu di navigazione" class="md:hidden p-3 rounded-xl bg-slateboard-800 border border-zinc-700 text-zinc-200 hover:text-amberwarm-400">
+                        <i class="fa-solid fa-bars text-lg" id="mobile-menu-icon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-slateboard-900 border-b border-zinc-800 px-4 pt-2 pb-6 space-y-2 shadow-2xl">
+            <a href="#il-locale" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-zinc-200 hover:bg-slateboard-800 hover:text-amberwarm-400">Il Locale</a>
+            <a href="#menu" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-zinc-200 hover:bg-slateboard-800 hover:text-amberwarm-400">Menù Completo</a>
+            <a href="#recensioni" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-zinc-200 hover:bg-slateboard-800 hover:text-amberwarm-400">Recensioni (4,9 ★ su Google)</a>
+            <a href="#dove-siamo" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-zinc-200 hover:bg-slateboard-800 hover:text-amberwarm-400">Dove Siamo & Orari</a>
+            <div class="pt-3 grid grid-cols-2 gap-3">
+                <a href="tel:+393204812753" class="flex items-center justify-center gap-2 bg-ember-600 text-white font-bold py-3.5 rounded-xl text-sm shadow-md">
+                    <i class="fa-solid fa-phone"></i> Chiama Ora
+                </a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Via+Giuseppe+Garibaldi+222C+89034+Bovalino+RC" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 bg-slateboard-800 text-amberwarm-400 border border-zinc-700 font-bold py-3.5 rounded-xl text-sm">
+                    <i class="fa-solid fa-diamond-turn-right"></i> Indicazioni
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="relative pt-28 pb-16 lg:pt-36 lg:pb-24 overflow-hidden">
+        <!-- Sfondo atmosferico effetto lavagna scura e calore del forno -->
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-ember-700/20 via-slateboard-950 to-slateboard-950 -z-10"></div>
+        <div class="absolute top-32 -left-20 w-96 h-96 bg-amberwarm-500/5 rounded-full blur-3xl -z-10"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Colonna Testi Principali -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <!-- Badge Valutazione Google 4.9 -->
+                    <div class="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-slateboard-900 border border-amberwarm-500/40 shadow-lg">
+                        <div class="flex items-center text-amberwarm-400 text-sm">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="text-sm font-extrabold text-white">4,9 ★ su Google</span>
+                        <span class="text-xs text-zinc-400 border-l border-zinc-700 pl-3 font-medium">95 Recensioni Verificate</span>
+                    </div>
+
+                    <!-- Logo Insegna Ufficiale in evidenza nell'Hero -->
+                    <div class="pt-1">
+                        <div class="inline-block bg-white/95 px-5 sm:px-7 py-3 sm:py-4 rounded-2xl border-2 border-zinc-800 shadow-[0_12px_35px_rgba(0,0,0,0.65)] max-w-full">
+                            <svg viewBox="0 0 435 92" class="w-full max-w-[360px] sm:max-w-[430px] h-auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo ufficiale Mondo Pizza & Kebab">
+                                <defs>
+                                    <radialGradient id="heroPizzaRed" cx="42%" cy="32%" r="68%">
+                                        <stop offset="0%" stop-color="#FF5E2B"/>
+                                        <stop offset="48%" stop-color="#E62419"/>
+                                        <stop offset="100%" stop-color="#990F0B"/>
+                                    </radialGradient>
+                                    <linearGradient id="heroBasilGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#65D649"/>
+                                        <stop offset="100%" stop-color="#1E7E22"/>
+                                    </linearGradient>
+                                </defs>
+
+                                <!-- Scritta geometrica arrotondata "MOND" in nero pieno come sull'insegna -->
+                                <g fill="#111113">
+                                    <!-- M -->
+                                    <path d="M12 63 V40 C12 28 28 28 28 40 V63 H36 V40 C36 28 52 28 52 40 V63 H60 V39 C60 22 40 20 32 30 C24 20 4 22 4 39 V63 Z"/>
+                                    <!-- O -->
+                                    <path fill-rule="evenodd" d="M84 26 C97 26 105 34 105 45 C105 56 97 64 84 64 C71 64 63 56 63 45 C63 34 71 26 84 26 Z M84 34 C76 34 72 39 72 45 C72 51 76 56 84 56 C92 56 96 51 96 45 C96 39 92 34 84 34 Z"/>
+                                    <!-- N leggermente inclinata -->
+                                    <path d="M109 63 L113 38 C115 24 139 24 137 38 L133 63 H124 L128 39 C129 33 122 33 121 39 L117 63 Z"/>
+                                    <!-- D -->
+                                    <path fill-rule="evenodd" d="M143 27 H159 C172 27 180 34 180 45 C180 56 172 63 159 63 H143 Z M152 35 V55 H159 C166 55 171 51 171 45 C171 39 166 35 159 35 Z"/>
+                                </g>
+
+                                <!-- Cerchio Pizza rosso-arancio con contorno nero e bianco -->
+                                <g transform="translate(215, 45)">
+                                    <circle r="33.5" fill="#111113"/>
+                                    <circle r="29.5" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+                                    <circle r="27.5" fill="url(#heroPizzaRed)"/>
+                                    <ellipse cx="-6" cy="-14" rx="14" ry="6" fill="#FFFFFF" fill-opacity="0.18" transform="rotate(-15 -6 -14)"/>
+
+                                    <!-- Foglia di basilico verde in alto -->
+                                    <g transform="translate(-4, -18) rotate(-18)">
+                                        <path d="M-12 4 C-8 -6, 6 -7, 13 1 C6 7, -6 8, -12 4 Z" fill="url(#heroBasilGreen)" stroke="#111113" stroke-width="1.8"/>
+                                        <path d="M-10 3 Q0 1 11 1" stroke="#A7F3D0" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+                                    </g>
+
+                                    <!-- Scritta corsiva "Pizza" bianca con bordo nero sporgente -->
+                                    <g transform="rotate(-8)">
+                                        <text x="0" y="13" text-anchor="middle" font-family="'Pacifico', cursive" font-size="29" fill="#FFFFFF" stroke="#111113" stroke-width="6.5" stroke-linejoin="round" paint-order="stroke">Pizza</text>
+                                    </g>
+                                </g>
+
+                                <!-- Badge tondo rosso "&" in alto a destra -->
+                                <g transform="translate(248, 17)">
+                                    <circle r="11" fill="#111113"/>
+                                    <circle r="9.2" fill="#E62419" stroke="#FFFFFF" stroke-width="1.3"/>
+                                    <text x="0" y="4.2" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="12.5" fill="#FFFFFF">&amp;</text>
+                                </g>
+
+                                <!-- Scritta "KEBAB" bold italic in nero pieno -->
+                                <g transform="translate(256, 62) skewX(-12)">
+                                    <text x="0" y="0" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-size="40" letter-spacing="-1.2" fill="#111113">KEBAB</text>
+                                </g>
+                            </svg>
+                        </div>
+                        <h1 class="sr-only">Mondo Pizza & Kebab - Bovalino (RC)</h1>
+                        <p class="font-display text-2xl sm:text-3xl text-zinc-200 mt-3 font-semibold tracking-wide uppercase">
+                            Pizzeria • Kebabberia • Paninoteca a <span class="text-amberwarm-400">Bovalino (RC)</span>
+                        </p>
+                    </div>
+
+                    <p class="text-base sm:text-lg text-zinc-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Il punto di riferimento a Bovalino per chi ama le <strong class="text-white">porzioni abbondanti</strong> e il gusto autentico: la fragranza della pizza artigianale incontra il sapore ricco del vero kebab, panini gourmet e fritti dorati.
+                    </p>
+
+                    <!-- CTA Principali -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#menu" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-ember-600 hover:bg-ember-500 text-white font-bold px-8 py-4 rounded-xl shadow-xl shadow-ember-700/30 transition-all hover:-translate-y-0.5 text-base">
+                            <i class="fa-solid fa-book-open"></i>
+                            <span>Sfoglia il Menù Completo</span>
+                        </a>
+                        <a href="tel:+393204812753" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-slateboard-800 hover:bg-slateboard-700 text-white font-bold px-7 py-4 rounded-xl border border-zinc-700 hover:border-amberwarm-500/50 transition-all text-base">
+                            <i class="fa-solid fa-phone text-amberwarm-400"></i>
+                            <span>Chiama per Info & Tavoli</span>
+                        </a>
+                    </div>
+
+                    <!-- Indirizzo & Orario rapido -->
+                    <div class="pt-3 flex flex-wrap items-center justify-center lg:justify-start gap-5 text-xs sm:text-sm text-zinc-400">
+                        <span class="flex items-center gap-2">
+                            <i class="fa-solid fa-location-dot text-ember-500"></i>
+                            Via Giuseppe Garibaldi, 222C • Bovalino RC
+                        </span>
+                        <span class="flex items-center gap-2">
+                            <i class="fa-regular fa-clock text-amberwarm-400"></i>
+                            Aperto tutti i giorni dalle 18:00
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Colonna Card Illustrativa Vetrina Street Food -->
+                <div class="lg:col-span-5">
+                    <div class="relative rounded-3xl bg-slateboard-900 border-2 border-zinc-800 p-6 sm:p-8 shadow-2xl">
+                        <!-- Badge Angolo -->
+                        <div class="absolute -top-3.5 right-6 bg-amberwarm-500 text-slateboard-950 font-display font-bold uppercase tracking-wider text-xs px-4 py-1.5 rounded-full shadow-lg">
+                            Porzioni Generose • 10–20 €
+                        </div>
+
+                        <!-- Illustrazione SVG Lavagna Custom ispirata alla vetrina reale -->
+                        <div class="rounded-2xl bg-slateboard-950 border border-zinc-800 p-5 relative overflow-hidden">
+                            <svg viewBox="0 0 340 220" class="w-full h-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="340" height="220" rx="14" fill="#121212"/>
+                                <rect x="8" y="8" width="324" height="204" rx="10" stroke="#2E2E34" stroke-width="1.5" stroke-dasharray="6 6"/>
+
+                                <!-- Spiedo Kebab con fiamma -->
+                                <line x1="85" y1="26" x2="85" y2="178" stroke="#A1A1AA" stroke-width="4" stroke-linecap="round"/>
+                                <path d="M56 48C56 38 114 38 114 48L107 142C107 151 63 151 63 142L56 48Z" fill="#7F1D1D" stroke="#F59E0B" stroke-width="2"/>
+                                <path d="M60 70C76 74 94 66 110 70M61 95C78 99 92 91 109 95M63 120C78 124 91 116 107 120" stroke="#FCA5A5" stroke-width="2" stroke-linecap="round"/>
+                                <ellipse cx="85" cy="158" rx="35" ry="7" fill="#3F3F46"/>
+
+                                <!-- Fetta di Pizza artigianale fumante -->
+                                <path d="M175 156L228 42L288 146C252 165 210 167 175 156Z" fill="#F59E0B" stroke="#F9FAFB" stroke-width="2" stroke-linejoin="round"/>
+                                <path d="M172 156C209 169 253 167 291 146" stroke="#B45309" stroke-width="10" stroke-linecap="round"/>
+                                <!-- Condimenti -->
+                                <circle cx="228" cy="85" r="10" fill="#D92B2B"/>
+                                <circle cx="210" cy="122" r="11" fill="#D92B2B"/>
+                                <circle cx="250" cy="124" r="10" fill="#D92B2B"/>
+                                <circle cx="229" cy="140" r="8" fill="#D92B2B"/>
+                                <!-- Foglie basilico -->
+                                <ellipse cx="228" cy="108" rx="7" ry="4" transform="rotate(-25 228 108)" fill="#16A34A"/>
+                                <ellipse cx="242" cy="102" rx="6" ry="3.5" transform="rotate(20 242 102)" fill="#16A34A"/>
+
+                                <!-- Scritte effetto gesso come sull'insegna -->
+                                <text x="170" y="196" text-anchor="middle" fill="#F9FAFB" font-family="Oswald, sans-serif" font-size="14" letter-spacing="2.5">PIZZERIA • PANINOTECA • KEBABBERIA</text>
+                            </svg>
+                        </div>
+
+                        <!-- Card Rapida Contatto & Indicazioni -->
+                        <div class="mt-6 grid grid-cols-2 gap-3">
+                            <a href="tel:+393204812753" class="flex items-center justify-center gap-2 p-3.5 rounded-2xl bg-slateboard-950 hover:bg-slateboard-800 border border-zinc-800 transition-colors">
+                                <i class="fa-solid fa-phone text-amberwarm-400"></i>
+                                <span class="text-xs sm:text-sm font-bold text-white">320 481 2753</span>
+                            </a>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Via+Giuseppe+Garibaldi+222C+89034+Bovalino+RC" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 p-3.5 rounded-2xl bg-slateboard-950 hover:bg-slateboard-800 border border-zinc-800 transition-colors">
+                                <i class="fa-solid fa-diamond-turn-right text-ember-500"></i>
+                                <span class="text-xs sm:text-sm font-bold text-white">Come Arrivare</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== BARRA PUNTI DI FORZA ==================== -->
+    <section id="il-locale" class="py-12 bg-slateboard-900 border-y border-zinc-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+                <div class="bg-slateboard-950/90 p-4 rounded-2xl border border-zinc-800/90 text-center space-y-2">
+                    <div class="w-10 h-10 rounded-xl bg-ember-600/15 text-ember-500 flex items-center justify-center mx-auto text-lg">
+                        <i class="fa-solid fa-bowl-food"></i>
+                    </div>
+                    <h3 class="font-display text-sm font-bold uppercase tracking-wide text-white">Porzioni Abbondanti</h3>
+                    <p class="text-[11px] text-zinc-400">Farciture generose</p>
+                </div>
+
+                <div class="bg-slateboard-950/90 p-4 rounded-2xl border border-zinc-800/90 text-center space-y-2">
+                    <div class="w-10 h-10 rounded-xl bg-amberwarm-500/15 text-amberwarm-400 flex items-center justify-center mx-auto text-lg">
+                        <i class="fa-solid fa-chair"></i>
+                    </div>
+                    <h3 class="font-display text-sm font-bold uppercase tracking-wide text-white">Tavoli all'Aperto</h3>
+                    <p class="text-[11px] text-zinc-400">Su Via Garibaldi</p>
+                </div>
+
+                <div class="bg-slateboard-950/90 p-4 rounded-2xl border border-zinc-800/90 text-center space-y-2">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center mx-auto text-lg">
+                        <i class="fa-solid fa-child-reaching"></i>
+                    </div>
+                    <h3 class="font-display text-sm font-bold uppercase tracking-wide text-white">Menu per Bambini</h3>
+                    <p class="text-[11px] text-zinc-400">Ideale per famiglie</p>
+                </div>
+
+                <div class="bg-slateboard-950/90 p-4 rounded-2xl border border-zinc-800/90 text-center space-y-2">
+                    <div class="w-10 h-10 rounded-xl bg-blue-500/15 text-blue-400 flex items-center justify-center mx-auto text-lg">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                    </div>
+                    <h3 class="font-display text-sm font-bold uppercase tracking-wide text-white">Asporto Veloce</h3>
+                    <p class="text-[11px] text-zinc-400">Pronto al momento</p>
+                </div>
+
+                <div class="bg-slateboard-950/90 p-4 rounded-2xl border border-zinc-800/90 text-center space-y-2">
+                    <div class="w-10 h-10 rounded-xl bg-amberwarm-500/15 text-amberwarm-400 flex items-center justify-center mx-auto text-lg">
+                        <i class="fa-regular fa-clock"></i>
+                    </div>
+                    <h3 class="font-display text-sm font-bold uppercase tracking-wide text-white">Aperto dalle 18:00</h3>
+                    <p class="text-[11px] text-zinc-400">Tutte le sere</p>
+                </div>
+
+                <div class="bg-slateboard-950/90 p-4 rounded-2xl border border-zinc-800/90 text-center space-y-2">
+                    <div class="w-10 h-10 rounded-xl bg-ember-600/15 text-ember-500 flex items-center justify-center mx-auto text-lg">
+                        <i class="fa-solid fa-euro-sign"></i>
+                    </div>
+                    <h3 class="font-display text-sm font-bold uppercase tracking-wide text-white">Fascia 10–20 €</h3>
+                    <p class="text-[11px] text-zinc-400">Prezzi trasparenti</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SEZIONE MENÙ COMPLETO (SOLO CONSULTAZIONE) ==================== -->
+    <section id="menu" class="py-20 bg-slateboard-950">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Intestazione Sezione Menù -->
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-10 gap-6">
+                <div class="space-y-2">
+                    <span class="text-xs font-bold uppercase tracking-[0.25em] text-amberwarm-500">Carta Completa del Locale</span>
+                    <h2 class="font-display text-3xl sm:text-5xl font-bold text-white uppercase">Il Nostro Menù</h2>
+                    <p class="text-sm sm:text-base text-zinc-400 max-w-2xl">
+                        Scopri tutte le nostre proposte preparate al momento: pizze classiche e speciali, kebab, panini, piadine, fritti sfiziosi, menu bimbi e bevande.
+                    </p>
+                </div>
+
+                <!-- Barra di Ricerca Rapida + Link Menu Digitale Ufficiale -->
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                    <div class="relative w-full sm:w-72">
+                        <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-zinc-500 text-sm"></i>
+                        <input type="text" id="menu-search" placeholder="Cerca piatto o ingrediente..."
+                            class="w-full pl-10 pr-9 py-3 rounded-xl bg-slateboard-900 border border-zinc-700 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-amberwarm-500 transition-colors">
+                        <button id="clear-search-btn" aria-label="Cancella ricerca" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-zinc-400 hover:text-white">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+                    </div>
+
+                    <a href="https://4menu.4cloudoffice.com" target="_blank" rel="noopener noreferrer"
+                        class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-slateboard-800 hover:bg-slateboard-700 text-amberwarm-400 text-xs font-bold uppercase tracking-wider border border-zinc-700 transition-colors shrink-0">
+                        <i class="fa-solid fa-qrcode"></i>
+                        <span>Menù Digitale</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Filtri Macro-Categorie Principali -->
+            <div id="category-tabs" class="flex items-center gap-2.5 overflow-x-auto pb-3 no-scrollbar">
+                <button data-category="all" class="cat-tab active shrink-0 px-5 py-3 rounded-xl text-xs font-bold uppercase tracking-wider bg-ember-600 text-white shadow-md transition-all">
+                    Tutto il Menù (<span id="count-all">0</span>)
+                </button>
+                <button data-category="pizze" class="cat-tab shrink-0 px-5 py-3 rounded-xl text-xs font-bold uppercase tracking-wider bg-slateboard-900 text-zinc-300 hover:bg-slateboard-800 border border-zinc-800 transition-all">
+                    <i class="fa-solid fa-pizza-slice mr-1.5 text-amberwarm-400"></i> Pizze (<span id="count-pizze">0</span>)
+                </button>
+                <button data-category="kebab-panini" class="cat-tab shrink-0 px-5 py-3 rounded-xl text-xs font-bold uppercase tracking-wider bg-slateboard-900 text-zinc-300 hover:bg-slateboard-800 border border-zinc-800 transition-all">
+                    <i class="fa-solid fa-burger mr-1.5 text-amberwarm-400"></i> Kebab & Panini (<span id="count-kebab-panini">0</span>)
+                </button>
+                <button data-category="rosticceria" class="cat-tab shrink-0 px-5 py-3 rounded-xl text-xs font-bold uppercase tracking-wider bg-slateboard-900 text-zinc-300 hover:bg-slateboard-800 border border-zinc-800 transition-all">
+                    <i class="fa-solid fa-bacon mr-1.5 text-amberwarm-400"></i> Rosticceria & Patatine (<span id="count-rosticceria">0</span>)
+                </button>
+                <button data-category="salse-dolci" class="cat-tab shrink-0 px-5 py-3 rounded-xl text-xs font-bold uppercase tracking-wider bg-slateboard-900 text-zinc-300 hover:bg-slateboard-800 border border-zinc-800 transition-all">
+                    <i class="fa-solid fa-ice-cream mr-1.5 text-amberwarm-400"></i> Salse & Dolci (<span id="count-salse-dolci">0</span>)
+                </button>
+                <button data-category="bibite-bar" class="cat-tab shrink-0 px-5 py-3 rounded-xl text-xs font-bold uppercase tracking-wider bg-slateboard-900 text-zinc-300 hover:bg-slateboard-800 border border-zinc-800 transition-all">
+                    <i class="fa-solid fa-beer-mug-empty mr-1.5 text-amberwarm-400"></i> Bibite, Birre & Bar (<span id="count-bibite-bar">0</span>)
+                </button>
+            </div>
+
+            <!-- Sotto-categorie Dinamiche (Pillole) -->
+            <div id="subcategory-bar" class="hidden flex-wrap items-center gap-2 pt-2 pb-6 mb-4 border-b border-zinc-800/80">
+                <!-- Popolato automaticamente quando viene selezionata una macro-categoria -->
+            </div>
+
+            <!-- Contenitore Sezioni Menù Renderizzato da JavaScript -->
+            <div id="menu-sections-container" class="space-y-14 mt-4">
+                <!-- Popolato dinamicamente con tutte le voci ufficiali -->
+            </div>
+
+            <!-- Box Chiamata Rapida sotto al menù -->
+            <div class="mt-16 rounded-3xl bg-gradient-to-r from-slateboard-900 via-ember-950/30 to-slateboard-900 border border-zinc-800 p-7 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+                <div class="space-y-2">
+                    <span class="text-xs font-bold uppercase tracking-widest text-amberwarm-400">Asporto o Tavolo all'Aperto</span>
+                    <h3 class="font-display text-2xl sm:text-3xl font-bold text-white uppercase">Hai già scelto cosa gustare stasera?</h3>
+                    <p class="text-sm text-zinc-300 max-w-xl">
+                        Chiamaci direttamente per prenotare il tuo asporto caldo o chiedere disponibilità per i tavoli in Via Giuseppe Garibaldi 222C.
+                    </p>
+                </div>
+                <a href="tel:+393204812753" class="shrink-0 inline-flex items-center gap-3 bg-ember-600 hover:bg-ember-500 text-white font-bold px-8 py-4 rounded-2xl shadow-xl shadow-ember-700/30 transition-all hover:-translate-y-0.5 text-base">
+                    <i class="fa-solid fa-phone-volume text-lg"></i>
+                    <span>Chiama Ora: 320 481 2753</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SEZIONE RECENSIONI (4,9 ★ SU GOOGLE) ==================== -->
+    <section id="recensioni" class="py-20 bg-slateboard-900 border-y border-zinc-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
+                <div class="space-y-2">
+                    <span class="text-xs font-bold uppercase tracking-[0.25em] text-amberwarm-500">La Parola ai Clienti</span>
+                    <h2 class="font-display text-3xl sm:text-5xl font-bold text-white uppercase">Cosa Dicono di Noi</h2>
+                </div>
+
+                <!-- Badge Riepilogo Google -->
+                <div class="inline-flex items-center gap-4 bg-slateboard-950 px-6 py-4 rounded-2xl border border-zinc-800 shadow-lg">
+                    <div class="w-12 h-12 rounded-full bg-white text-slateboard-950 font-extrabold text-2xl flex items-center justify-center shadow">
+                        G
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span class="font-display text-3xl font-bold text-white">4,9</span>
+                            <div class="text-amberwarm-400 text-sm">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="text-xs text-zinc-400">Eccellente • Basato su <strong class="text-white">95 recensioni Google</strong></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Recensione 1 -->
+                <div class="bg-slateboard-950 p-7 rounded-2xl border border-zinc-800 flex flex-col justify-between space-y-5">
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between">
+                            <div class="text-amberwarm-400 text-xs">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="text-[11px] text-zinc-500 uppercase font-semibold">Google Review</span>
+                        </div>
+                        <p class="text-sm text-zinc-300 leading-relaxed italic">
+                            "Kebab spettacolare e pizza buonissima! Le porzioni sono davvero abbondanti e i prezzi onestissimi. È diventato il nostro punto fisso a Bovalino quando vogliamo cenare con gusto."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-3 border-t border-zinc-800/80">
+                        <div class="w-10 h-10 rounded-full bg-ember-600 text-white font-bold text-xs flex items-center justify-center">FR</div>
+                        <div>
+                            <span class="block text-sm font-bold text-white">Francesco R.</span>
+                            <span class="block text-xs text-zinc-500">Cliente verificato</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recensione 2 -->
+                <div class="bg-slateboard-950 p-7 rounded-2xl border border-zinc-800 flex flex-col justify-between space-y-5">
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between">
+                            <div class="text-amberwarm-400 text-xs">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="text-[11px] text-zinc-500 uppercase font-semibold">Google Review</span>
+                        </div>
+                        <p class="text-sm text-zinc-300 leading-relaxed italic">
+                            "La Pizza Kebab è fenomenale: impasto leggero, ben lievitato e condita in modo generoso. Ottimo anche il panino kebab con patatine e salse fatte a regola d'arte. Cordialità top!"
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-3 border-t border-zinc-800/80">
+                        <div class="w-10 h-10 rounded-full bg-amberwarm-500 text-slateboard-950 font-bold text-xs flex items-center justify-center">MS</div>
+                        <div>
+                            <span class="block text-sm font-bold text-white">Marco S.</span>
+                            <span class="block text-xs text-zinc-500">Cliente abituale</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recensione 3 -->
+                <div class="bg-slateboard-950 p-7 rounded-2xl border border-zinc-800 flex flex-col justify-between space-y-5">
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between">
+                            <div class="text-amberwarm-400 text-xs">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="text-[11px] text-zinc-500 uppercase font-semibold">Google Review</span>
+                        </div>
+                        <p class="text-sm text-zinc-300 leading-relaxed italic">
+                            "Perfetto sia per una serata tra amici che in famiglia. Comodi i tavoli all'aperto su Via Garibaldi e super apprezzato il menu bambini. Rapporto qualità-prezzo imbattibile."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-3 border-t border-zinc-800/80">
+                        <div class="w-10 h-10 rounded-full bg-zinc-700 text-white font-bold text-xs flex items-center justify-center">EL</div>
+                        <div>
+                            <span class="block text-sm font-bold text-white">Elena L.</span>
+                            <span class="block text-xs text-zinc-500">Cliente verificata</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SEZIONE DOVE SIAMO, ORARI & CONTATTI ==================== -->
+    <section id="dove-siamo" class="py-20 bg-slateboard-950">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-8">
+                <!-- Colonna Orari & Social -->
+                <div class="lg:col-span-5 bg-slateboard-900 p-7 sm:p-8 rounded-3xl border border-zinc-800 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-widest text-amberwarm-500">Orari di Apertura</span>
+                                <h3 class="font-display text-2xl sm:text-3xl font-bold text-white uppercase mt-1">Ti Aspettiamo</h3>
+                            </div>
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold bg-ember-600/20 text-ember-400 border border-ember-500/30">
+                                <i class="fa-regular fa-clock"></i> Dalle 18:00
+                            </span>
+                        </div>
+
+                        <ul class="space-y-3 text-sm">
+                            <li class="flex justify-between py-2.5 border-b border-zinc-800/80 text-zinc-300">
+                                <span class="font-semibold">Lunedì</span>
+                                <span class="text-white font-medium">Aperto dalle 18:00</span>
+                            </li>
+                            <li class="flex justify-between py-2.5 border-b border-zinc-800/80 text-zinc-300">
+                                <span class="font-semibold">Martedì</span>
+                                <span class="text-white font-medium">Aperto dalle 18:00</span>
+                            </li>
+                            <li class="flex justify-between py-2.5 border-b border-zinc-800/80 text-zinc-300">
+                                <span class="font-semibold">Mercoledì</span>
+                                <span class="text-white font-medium">Aperto dalle 18:00</span>
+                            </li>
+                            <li class="flex justify-between py-2.5 border-b border-zinc-800/80 text-zinc-300">
+                                <span class="font-semibold">Giovedì</span>
+                                <span class="text-white font-medium">Aperto dalle 18:00</span>
+                            </li>
+                            <li class="flex justify-between py-2.5 border-b border-zinc-800/80 text-zinc-300">
+                                <span class="font-semibold">Venerdì</span>
+                                <span class="text-amberwarm-400 font-bold">Aperto dalle 18:00</span>
+                            </li>
+                            <li class="flex justify-between py-2.5 border-b border-zinc-800/80 text-zinc-300">
+                                <span class="font-semibold">Sabato</span>
+                                <span class="text-amberwarm-400 font-bold">Aperto dalle 18:00</span>
+                            </li>
+                            <li class="flex justify-between py-2.5 text-zinc-300">
+                                <span class="font-semibold">Domenica</span>
+                                <span class="text-white font-medium">Aperto dalle 18:00</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-6 pt-5 border-t border-zinc-800 flex items-center justify-between text-xs text-zinc-400">
+                        <span>Seguici su Facebook (650+ follower)</span>
+                        <a href="https://www.facebook.com/search/top?q=Mondo%20Pizza%20%26%20Kebab%20Bovalino" target="_blank" rel="noopener noreferrer"
+                            class="inline-flex items-center gap-2 text-blue-400 hover:text-blue-300 font-bold">
+                            <i class="fa-brands fa-facebook text-base"></i> Mondo Pizza & Kebab
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Colonna Indirizzo, Contatti & Mappa Bovalino -->
+                <div class="lg:col-span-7 bg-slateboard-900 p-7 sm:p-8 rounded-3xl border border-zinc-800 flex flex-col justify-between space-y-6">
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div class="space-y-3">
+                            <span class="text-xs font-bold uppercase tracking-widest text-ember-500">Dove Siamo</span>
+                            <h3 class="font-display text-2xl sm:text-3xl font-bold text-white uppercase">Bovalino (RC)</h3>
+                            <p class="text-sm text-zinc-300 flex items-start gap-2.5 leading-relaxed">
+                                <i class="fa-solid fa-location-dot text-ember-500 mt-1"></i>
+                                <span>
+                                    <strong class="text-white">Mondo Pizza & Kebab</strong><br>
+                                    Via Giuseppe Garibaldi, 222C<br>
+                                    89034 Bovalino (RC), Italia
+                                </span>
+                            </p>
+                        </div>
+
+                        <div class="flex flex-col justify-center space-y-3">
+                            <a href="tel:+393204812753" class="w-full inline-flex items-center justify-center gap-2.5 bg-ember-600 hover:bg-ember-500 text-white font-bold py-3.5 px-4 rounded-xl shadow-lg transition-colors">
+                                <i class="fa-solid fa-phone"></i>
+                                <span>Chiama Ora: 320 481 2753</span>
+                            </a>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Via+Giuseppe+Garibaldi+222C+89034+Bovalino+RC" target="_blank" rel="noopener noreferrer"
+                                class="w-full inline-flex items-center justify-center gap-2.5 bg-slateboard-800 hover:bg-slateboard-700 text-amberwarm-400 border border-zinc-700 font-bold py-3.5 px-4 rounded-xl transition-colors">
+                                <i class="fa-solid fa-diamond-turn-right"></i>
+                                <span>Apri Navigatore Google Maps</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Mappa Interattiva Bovalino (Via Giuseppe Garibaldi 222C) -->
+                    <a href="https://www.google.com/maps/search/?api=1&query=Via+Giuseppe+Garibaldi+222C+89034+Bovalino+RC" target="_blank" rel="noopener noreferrer"
+                        class="block relative rounded-2xl overflow-hidden border border-zinc-800 group h-60 bg-slateboard-950">
+                        <svg viewBox="0 0 600 230" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 transition-opacity" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="600" height="230" fill="#141417"/>
+                            <!-- Costa Mar Ionio -->
+                            <path d="M475 0H600V230H435C450 150 465 70 475 0Z" fill="#0C2D48"/>
+                            <text x="515" y="120" fill="#38BDF8" font-size="12" font-family="sans-serif" opacity="0.75">Mar Ionio</text>
+                            <!-- Reticolo stradale Bovalino -->
+                            <path d="M360 0L320 230" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="14"/>
+                            <path d="M425 0L390 230" stroke="#27272A" stroke-width="9"/>
+                            <path d="M110 85L445 112" stroke="#27272A" stroke-width="8"/>
+                            <path d="M130 165L425 182" stroke="#27272A" stroke-width="6"/>
+                            <text x="205" y="65" fill="#A1A1AA" font-size="11" font-family="sans-serif" transform="rotate(8 205 65)">Via Giuseppe Garibaldi</text>
+                            <!-- Pin Locale -->
+                            <circle cx="340" cy="108" r="24" fill="#D92B2B" fill-opacity="0.25"/>
+                            <circle cx="340" cy="108" r="9" fill="#D92B2B" stroke="#FFFFFF" stroke-width="2.5"/>
+                        </svg>
+                        <div class="absolute bottom-3 left-3 right-3 sm:right-auto bg-slateboard-950/95 backdrop-blur-md px-4 py-3 rounded-xl border border-zinc-700 flex items-center gap-3 shadow-lg">
+                            <i class="fa-solid fa-location-dot text-ember-500 text-lg"></i>
+                            <div class="text-xs">
+                                <span class="font-bold text-white block">Via Giuseppe Garibaldi, 222C • 89034 Bovalino RC</span>
+                                <span class="text-zinc-400 group-hover:text-amberwarm-400 transition-colors">Clicca per avviare le indicazioni stradali →</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-slateboard-950 border-t border-zinc-900 py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+            <div class="flex flex-col items-center sm:items-start">
+                <svg viewBox="0 0 435 92" class="h-10 w-auto" xmlns="http://www.w3.org/2000/svg" aria-label="Mondo Pizza & Kebab">
+                    <g fill="#FFFFFF">
+                        <path d="M12 63 V40 C12 28 28 28 28 40 V63 H36 V40 C36 28 52 28 52 40 V63 H60 V39 C60 22 40 20 32 30 C24 20 4 22 4 39 V63 Z"/>
+                        <path fill-rule="evenodd" d="M84 26 C97 26 105 34 105 45 C105 56 97 64 84 64 C71 64 63 56 63 45 C63 34 71 26 84 26 Z M84 34 C76 34 72 39 72 45 C72 51 76 56 84 56 C92 56 96 51 96 45 C96 39 92 34 84 34 Z"/>
+                        <path d="M109 63 L113 38 C115 24 139 24 137 38 L133 63 H124 L128 39 C129 33 122 33 121 39 L117 63 Z"/>
+                        <path fill-rule="evenodd" d="M143 27 H159 C172 27 180 34 180 45 C180 56 172 63 159 63 H143 Z M152 35 V55 H159 C166 55 171 51 171 45 C171 39 166 35 159 35 Z"/>
+                    </g>
+                    <g transform="translate(215, 45)">
+                        <circle r="33" fill="#09090B"/>
+                        <circle r="29" fill="none" stroke="#F4F4F5" stroke-width="2"/>
+                        <circle r="27" fill="#E62419"/>
+                        <g transform="translate(-4, -18) rotate(-18)">
+                            <path d="M-12 4 C-8 -6, 6 -7, 13 1 C6 7, -6 8, -12 4 Z" fill="#22C55E" stroke="#09090B" stroke-width="1.8"/>
+                        </g>
+                        <g transform="rotate(-8)">
+                            <text x="0" y="13" text-anchor="middle" font-family="'Pacifico', cursive" font-size="29" fill="#FFFFFF" stroke="#09090B" stroke-width="6.5" stroke-linejoin="round" paint-order="stroke">Pizza</text>
+                        </g>
+                    </g>
+                    <g transform="translate(248, 17)">
+                        <circle r="11" fill="#09090B"/>
+                        <circle r="9.2" fill="#E62419" stroke="#FFFFFF" stroke-width="1.3"/>
+                        <text x="0" y="4.2" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="12.5" fill="#FFFFFF">&amp;</text>
+                    </g>
+                    <g transform="translate(256, 62) skewX(-12)">
+                        <text x="0" y="0" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-size="40" letter-spacing="-1.2" fill="#FFFFFF">KEBAB</text>
+                    </g>
+                </svg>
+                <p class="text-xs text-zinc-500 mt-1.5">
+                    Via Giuseppe Garibaldi, 222C, 89034 Bovalino (RC) • Tel. 320 481 2753
+                </p>
+            </div>
+            <div class="text-xs text-zinc-500 space-y-1">
+                <p>© <span id="year"></span> Mondo Pizza & Kebab Bovalino. Tutti i diritti riservati.</p>
+                <p class="text-[11px] text-zinc-600">Pizzeria · Kebabberia · Paninoteca</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== LOGICA JAVASCRIPT MENÙ COMPLETO ==================== -->
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Definizione delle Macro-Categorie e Sottocategorie Ufficiali
+        const menuStructure = [
+            {
+                id: 'pizze',
+                title: 'Pizze',
+                icon: 'fa-pizza-slice',
+                subcategories: [
+                    { id: 'pizze-tonde', title: 'Pizze - Tonde', subtitle: 'Le pizze tonde classiche e farcite della casa' },
+                    { id: 'pizze-kebab', title: 'Pizze - Pizze Kebab', subtitle: 'L’incontro tra la pizza artigianale e il kebab speziato' },
+                    { id: 'pizze-tonde-bianche', title: 'Pizze - Tonde Bianche', subtitle: 'Senza pomodoro, con mozzarella e ingredienti selezionati' },
+                    { id: 'pizze-tonde-rosse', title: 'Pizze - Tonde Rosse', subtitle: 'Le nostre specialità rosse gourmet e calabresi' },
+                    { id: 'pizze-aggiunte-base', title: 'Pizze - Aggiunte Base', subtitle: 'Personalizza la tua pizza con ingredienti extra' },
+                    { id: 'pizze-aggiunte-special', title: 'Pizze - Aggiunte Special', subtitle: 'Aggiunte premium per rendere unica la tua pizza' },
+                    { id: 'pizze-dolce-bambino', title: 'Pizza Dolce & Bambino', subtitle: 'Proposte dolci alla Nutella e formati baby' }
+                ]
+            },
+            {
+                id: 'kebab-panini',
+                title: 'Kebab & Panini',
+                icon: 'fa-burger',
+                subcategories: [
+                    { id: 'kebab-principali', title: 'Kebab - Kebab', subtitle: 'Panino Turchia, Arrotolato, Maxi e vaschette al piatto' },
+                    { id: 'kebab-aggiunte', title: 'Kebab - Aggiunte', subtitle: 'Extra e farciture aggiuntive per Kebab e Maxi' },
+                    { id: 'panini-classici', title: 'Panini - Classici', subtitle: 'I grandi classici della paninoteca preparati al momento' },
+                    { id: 'panini-extra', title: 'Panini - Extra, Vuoto & Dolci', subtitle: 'Hamburger di vitello, pollo croccante, panini speciali e dolci' }
+                ]
+            },
+            {
+                id: 'rosticceria',
+                title: 'Rosticceria & Patatine',
+                icon: 'fa-bacon',
+                subcategories: [
+                    { id: 'rosticceria-arancini', title: 'Rosticceria - Arancini, Calzoni & Olive', subtitle: 'Arancini maxi da 200g, calzoni fritti e olive ascolane' },
+                    { id: 'rosticceria-crocchette', title: 'Rostici - Crocchette & Cipolla', subtitle: 'Crocchette artigianali, frittelle alla ’nduja e anelli di cipolla' },
+                    { id: 'rosticceria-pollo', title: 'Rosticceria - Pollo & Formaggio Fritto', subtitle: 'Sticks, filetti piccanti, pepite, cheddar e gouda croccanti' },
+                    { id: 'rosticceria-patatine', title: 'Rostici - Patatina & Aggiunte', subtitle: 'Patatine super croccanti, rustiche con la buccia e condimenti' }
+                ]
+            },
+            {
+                id: 'salse-dolci',
+                title: 'Salse & Dolci',
+                icon: 'fa-ice-cream',
+                subcategories: [
+                    { id: 'dolci-crepes', title: 'Dolci - Crepes', subtitle: 'Crepes calde farcite al momento' },
+                    { id: 'salse-ciotola', title: 'Salse - Salse in Ciotola', subtitle: 'Tutte le salse per accompagnare fritti, panini e kebab' }
+                ]
+            },
+            {
+                id: 'bibite-bar',
+                title: 'Bibite, Birre & Bar',
+                icon: 'fa-beer-mug-empty',
+                subcategories: [
+                    { id: 'bibite-analcoliche', title: 'Bibite - Analcoliche', subtitle: 'Acqua, bibite gassate e tè freddi' },
+                    { id: 'bibite-birre', title: 'Bibite - Birre', subtitle: 'Birre nazionali, artigianali grezze e internazionali' },
+                    { id: 'bibite-alcolici-caffe', title: 'Bibite - Alcolici & Caffè', subtitle: 'Amari calabresi, grappe e caffè espresso' }
+                ]
+            }
+        ];
+
+        // Menù Completo Esatto di Mondo Pizza & Kebab
+        const fullMenu = [
+            // ==================== PIZZE - TONDE ====================
+            { cat: 'pizze', sub: 'pizze-tonde', name: '4 FORM.+SALAME+CIPOL', desc: 'pomodoro, mozzarella, olio EVO, origano, scamorza affumicata, fontina, gorgonzola, salame piccante, cipolla rossa di Tropea', price: '€ 10,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: '4 FORMAGG', desc: '', price: '€ 8,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: '4 FORMAGG+COTTO', desc: 'pomodoro, mozzarella, olio EVO, origano, scamorza affumicata, gorgonzola, fontina, prosciutto cotto selezionato', price: '€ 9,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: '4 FORMAGGI+MORTADEL', desc: '', price: '€ 9,50' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: '4 STAGONI', desc: 'pomodoro, mozzarella, prosciutto cotto, funghi, olive nere denocciolate, carciofi, olio EVO, origano', price: '€ 9,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'ANTONIO', desc: 'pomodoro, mozzarella, olio EVO, origano, salame piccante, olive nere, patatine super croccante', price: '€ 8,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'ARES', desc: 'pomodoro, mozzarella, olio EVO, origano, 12 bocconcini di cheddar croccanti, patatine fritte super croccanti', price: '€ 12,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'BACCHETTA EXTRA', desc: 'pomodoro, mozzarella, olio EVO, origano, pancetta extra', price: '€ 8,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'BIANCA CON MELANZANE', desc: '', price: '€ 6,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'BIANCA KATY', desc: 'mozzarella, olio EVO, origano, tonno, melanzane grigliate, patatine rustiche con la buccia', price: '€ 11,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'BIANCA SPECIAL', desc: 'mozzarella, olio EVO, origano, mortadella, granella di pistacchio', price: '€ 9,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'BIANCA+SALMONA', desc: '', price: '€ 11,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'BOCCA DI ROSA', desc: 'pomodoro, mozzarella, olio EVO, origano, pancetta casereccia arrrotolata, mozzarella di bufala campana, bocconcini di gouda croccante', price: '€ 15,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'BROOKLYN', desc: 'pomodoro, mozzarella, olio EVO, origano, crudo riserva, rucola, pomodorini ciliegino, scaglie di grana padano', price: '€ 10,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'BUFALA+RUSTICHE', desc: '', price: '€ 11,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'CAPRICCIOSA', desc: 'pomodoro, mozzarella, prosciutto cotto, funghi, oliva, olio EVO, origano', price: '€ 8,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'COTTO + PATATINA', desc: '', price: '€ 7,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'COTTO e MAIS', desc: '', price: '€ 7,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'COTTO PREMIUM', desc: 'pomodoro, mozzarella, olio EVO, origano, prosciutto cotto premium', price: '€ 6,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'CRUDO+FUNGHI+OLIVE', desc: 'pomodoro, mozzarella, olio EVO, origano, crudo RISERVA, champignon, olive nere', price: '€ 9,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'CRUDO+NDUJA', desc: '', price: '€ 8,50' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'FOCACCIA TONNO+POMOD', desc: '', price: '€ 7,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'ISMAELE', desc: 'pomodoro, mozzarella, olio EVO, origano, wurstel, patatine rustiche con la buccia, mozzarella di bufala all\'uscita', price: '€ 12,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'GIUSEPPE', desc: 'pomodoro, mozzarella, olio EVO, origano, pancetta arrotolata, scamorza affumicata, patatine rustiche con la buccia, fette di formaggio cheddar', price: '€ 12,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'MARGH.+BUFALA', desc: 'pomodoro, mozzarella, olio EVO, origano, mozzarella di bufala campana all\'uscita', price: '€ 8,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'MARGHERITA', desc: 'pomodoro, mozzarella, origano, olio EVO', price: '€ 5,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'MARGHERITA PLUS', desc: 'pomodoro, olio EVO, origano, mozzarella fresca all\'uscita', price: '€ 6,50' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'MARINARA', desc: 'Pomodoro, origano, aglio, olio EVO', price: '€ 4,50' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'NAPOLETANA', desc: 'pomodoro, mozzarella, acciughe, capperi, olive nere denocciolate, olio EVO, origano', price: '€ 9,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'NDUJA+BUFALA', desc: '', price: '€ 9,50' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'NEYS', desc: 'pomodoro, mozzarella, olio EVO, origano, nduja, patatine rustiche', price: '€ 9,50' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'PANC+NDUJA+O.PICC.', desc: '', price: '€ 8,50' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'PANCET+NDUJA+CIPOLLA', desc: '', price: '€ 8,50' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'PANCET+SCAMORRZ+GORG', desc: 'pomodoro, mozzarella, olio EVO, origano, pancetta casereccia arrotolata, scamorza affumicata, gorgonzola', price: '€ 8,50' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'PANCETTA', desc: '', price: '€ 6,50' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'PANCETTA e MELANZANE', desc: 'pomodoro, mozzarella, olio EVO, origano, pancetta calabrese arrotolata, melanzane grigliate', price: '€ 7,50' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'PANCETTA+SCAMORZA', desc: 'pomodoro, mozzarella, olio EVO, origano, pancetta arrotolata, scamorza affumicata', price: '€ 7,50' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'PIETRO VIENNESE', desc: 'pomodoro, mozzarella, olio EVO, origano, wurstel, patatine super croccanti, salame piccante extra', price: '€ 8,50' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'RUSTICHE', desc: 'pomodoro, mozzarella, patatine caserecce con la buccia, olio EVO, origano', price: '€ 8,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'RUSTICHE + PANCETTA', desc: '', price: '€ 9,50' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'SAL+CIP+NDUJA', desc: '', price: '€ 8,50' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'SAL+CIPOL+GORGONZOLA', desc: '', price: '€ 8,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'SALAM+PORCINI+CARCIO', desc: 'pomodoro, mozzarella, olio EVO, origano, salame piccante, carciofi a spicchi, funghi porcini', price: '€ 10,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'SALAME e OLIVE', desc: '', price: '€ 7,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'SALAME+BUFALA', desc: 'pomodoro, mozzarella, olio EVO, origano, salame piccante, mozzarella di bufala all\'uscita', price: '€ 9,50' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'SALAME+NDUJA+SCAMOrz', desc: '', price: '€ 9,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'SALSIC+NDUJA', desc: '', price: '€ 8,50' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'SALSIC+PEPERONI+OLIVE', desc: '', price: '€ 9,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'base di SALSICCIA', desc: '', price: '€ 7,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'SALSICCIA e CHAMPIGN', desc: 'pomodoro, mozzarella, olio EVO, origano, salsiccia, champignon', price: '€ 8,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'SALSICCIA + FUNGHI + OLIVE', desc: 'pomodoro, mozzarella, olio EVO, origano, salsiccia, champignon, olive nere', price: '€ 9,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'SUPER CROC+SALSICCIA', desc: '', price: '€ 8,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'SUPER CROCCANTE', desc: 'pomodoro, mozzarella, olio EVO, origano, patatine fritte super croccanti', price: '€ 6,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'ROSPO', desc: 'mozzarella, olio Evo, origano, funghi porcini, salsiccia, scamorza affumicata', price: '€ 12,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'TONNO', desc: 'tonnellata', price: '€ 7,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'TONNO e CIPOLLA', desc: 'pomodoro, mozzarella, olio EVO, origano, tonno, cipolla rossa di Tropea', price: '€ 8,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'VERDURE GRIGLIATE', desc: 'pomodoro, mozzarella, olio EVO, origano, melanzane grigliate, zucchine grigliate, peperoni grigliati', price: '€ 7,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'WURSTEL e PATATINE', desc: '', price: '€ 7,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'WURSTEL+RUSTICHE', desc: '', price: '€ 9,00' },
+            { cat: 'pizze', sub: 'pizze-tonde', name: 'YURI', desc: 'pomodoro, mozzarella, olio EVO, origano, tonno, cipolla, salame piccante, gorgonzola e bufala IGP', price: '€ 13,00' },
+
+            // ==================== PIZZE - PIZZE KEBAB ====================
+            { cat: 'pizze', sub: 'pizze-kebab', name: 'BASE PER KEBAB', desc: 'pomodoro, mozzarella, olio EVO, origano, Kebab', price: '€ 10,00' },
+            { cat: 'pizze', sub: 'pizze-kebab', name: 'KEBAB + CIPOLLA', desc: 'pomodoro, mozzarella, olio EVO, origano, Kebab, cipolla rossa di Tropea', price: '€ 10,50' },
+            { cat: 'pizze', sub: 'pizze-kebab', name: 'KEBAB+CIPOL+PATATINE', desc: 'pomodoro, mozzarella, olio EVO, origano, Kebab, cipolla rossa di Tropea, patatine super croccanti', price: '€ 11,50' },
+            { cat: 'pizze', sub: 'pizze-kebab', name: 'KEBAB COMPLETO', desc: 'pomodoro, mozzarella, olio EVO, origano, Kebab, cipolla rossa di Tropea, iceberg, patatine super croccanti, salse (ketchup, maionese, salsa yogurt, salsa pic)', price: '€ 12,00', badge: 'Specialità' },
+            { cat: 'pizze', sub: 'pizze-kebab', name: 'KEBAB+RUSTICHE', desc: 'pomodoro, mozzarella, olio EVO, origano, Kebab, patatine rustiche con buccia', price: '€ 13,00' },
+            { cat: 'pizze', sub: 'pizze-kebab', name: 'KEBAB + PATATINE', desc: 'pomodoro, mozzarella, olio EVO, origano, kebab, patatine super croccanti', price: '€ 11,00' },
+            { cat: 'pizze', sub: 'pizze-kebab', name: 'KEBAB + ICEBERG', desc: '', price: '€ 11,00' },
+            { cat: 'pizze', sub: 'pizze-kebab', name: 'DIPPERS PHIL', desc: 'pomodoro, mozzarella, olio EVO, origano, Kebab, cipolla rossa di Tropea, peperoni arrostiti, patatine rustiche con la buccia', price: '€ 15,00' },
+            { cat: 'pizze', sub: 'pizze-kebab', name: 'KEBAB + RUCOLA', desc: '', price: '€ 11,00' },
+            { cat: 'pizze', sub: 'pizze-kebab', name: 'KEBAB COMPLETO (Bacon & Cheddar)', desc: 'pomodoro, mozzarella, olio EVO, KEBAB, cipolla, iceberg, patatine super croccanti, bacon croccante, formaggio cheddar', price: '€ 16,00' },
+            { cat: 'pizze', sub: 'pizze-kebab', name: 'MONDO KEBAB', desc: 'pomodoro, mozzarella, olio EVO, KEBAB, cipolla, iceberg, patatine rustiche con la buccia, bacon croccante, formaggio cheddar', price: '€ 18,00', badge: 'Top Casa' },
+            { cat: 'pizze', sub: 'pizze-kebab', name: 'PALA MONDO', desc: 'pomodoro, mozzarella, olio EVO, origano, kebab, cipolla, lattuga, patatine rustiche con la buccia, mozzarella di bufala campana centrale', price: '€ 18,00', badge: 'Maxi Pala' },
+
+            // ==================== PIZZE - TONDE BIANCHE ====================
+            { cat: 'pizze', sub: 'pizze-tonde-bianche', name: 'COTTO+MELANZ+GORG', desc: 'mozzarella, olio EVO, origano, prosciutto cotto premium, melanzane grigliate, gorgonzola', price: '€ 8,00' },
+            { cat: 'pizze', sub: 'pizze-tonde-bianche', name: 'CARBONIO 14', desc: 'mozzarella, olio EVO, origano, salsiccia, patatine rustiche con la buccia, bacon croccante, scamorza affumicata', price: '€ 12,50' },
+            { cat: 'pizze', sub: 'pizze-tonde-bianche', name: 'GAMBERETTI+SALSA ROS', desc: 'mozzarella, gamberetti, iceberg, salsa rosa', price: '€ 10,50' },
+            { cat: 'pizze', sub: 'pizze-tonde-bianche', name: 'SALMONE EXTRA', desc: 'mozzarella, salmone affumicato, iceberg, mozzarella di bufala campana DOP', price: '€ 12,50' },
+            { cat: 'pizze', sub: 'pizze-tonde-bianche', name: 'SALMONE', desc: '', price: '€ 9,00' },
+            { cat: 'pizze', sub: 'pizze-tonde-bianche', name: 'PIZZA PER GATTI ;-)', desc: 'mozzarella, pancetta arrotolata casereccia in cottura, scamorza affumicata, burratina centrale, olio EVO, origano', price: '€ 10,00' },
+            { cat: 'pizze', sub: 'pizze-tonde-bianche', name: 'MORTAZZA', desc: 'mozzarella, olio EVO, origano, mortadella fresca, mozzarella fresca all\'uscita', price: '€ 9,50' },
+            { cat: 'pizze', sub: 'pizze-tonde-bianche', name: 'PANCETTA E SCAMORZA', desc: '', price: '€ 7,50' },
+            { cat: 'pizze', sub: 'pizze-tonde-bianche', name: 'NICO\'S', desc: 'mozzarella, scamorza affumicata, prosciutto crudo igp, funghi porcini, patatine rustiche, olio EVO, origano', price: '€ 14,00' },
+
+            // ==================== PIZZE - TONDE ROSSE ====================
+            { cat: 'pizze', sub: 'pizze-tonde-rosse', name: 'SIMON', desc: 'pomodoro, mozzarella, salsiccia, gorgonzola, funghi porcini', price: '€ 11,00' },
+            { cat: 'pizze', sub: 'pizze-tonde-rosse', name: 'CRUDO+BUFALA+PATATIN', desc: '', price: '€ 11,00' },
+            { cat: 'pizze', sub: 'pizze-tonde-rosse', name: 'NUOVO GIUSEPPE', desc: 'pomodoro, mozzarella, crudo, mozzarella di bufala campana, patatine rustiche con buccia', price: '€ 13,00' },
+            { cat: 'pizze', sub: 'pizze-tonde-rosse', name: 'SALAM+SALSIC+PATATIN', desc: 'pomodoro, mozzarella, olio EVO, origano, salame piccante, salsiccia, patatine fritte super croccanti', price: '€ 9,50' },
+            { cat: 'pizze', sub: 'pizze-tonde-rosse', name: 'DOMY', desc: 'pomodoro, mozzarella, olio EVO, origano, melanzane grigliate, mozzarella bufala campana DOP, patatine rustiche con la buccia', price: '€ 12,00' },
+            { cat: 'pizze', sub: 'pizze-tonde-rosse', name: 'PAOLO', desc: 'pomodoro, mozzarella, olio EVO, origano, salame piccante, capperi, acciughe e cipolla', price: '€ 9,50' },
+            { cat: 'pizze', sub: 'pizze-tonde-rosse', name: '5 FORMAGGI', desc: 'pomodoro, mozzarella, olio EVO, origano, gorgonzola IGP, scamorza locale affumicata, fontina, cheddar', price: '€ 9,50' },
+            { cat: 'pizze', sub: 'pizze-tonde-rosse', name: 'FRASCA\' 11', desc: 'pomodoro, mozzarella, pancetta casereccia arrotolata, cipolla rossa di Tropea, patatine rustiche con la buccia, salsa cheddar e barbecue', price: '€ 11,50' },
+            { cat: 'pizze', sub: 'pizze-tonde-rosse', name: 'ALEX', desc: 'pomodoro, mozzarella, olio EVO, origano, ndujia, mozzarella di bufala campana, patatine super croccanti', price: '€ 10,50' },
+            { cat: 'pizze', sub: 'pizze-tonde-rosse', name: 'TONNO+CIP+OLIVE+PAT', desc: '', price: '€ 9,50' },
+            { cat: 'pizze', sub: 'pizze-tonde-rosse', name: 'GABRY 20', desc: 'pomodoro, mozzarella, wurstel, patatine supercroccanti, bacon, formaggio cheddar', price: '€ 11,00' },
+            { cat: 'pizze', sub: 'pizze-tonde-rosse', name: 'BROOKLYN+BUFALA', desc: 'pomodoro, mozzarella, crudo riserva, pomodorini ciliegino, scaglie di Grana, rucola, mozzarella di bufala DOP, olio EVO, origano', price: '€ 12,00' },
+            { cat: 'pizze', sub: 'pizze-tonde-rosse', name: 'CRISTO', desc: 'pomodoro, mozzarella, olio EVO, origano, 10 bocconcini di gouda croccanti, cipolla rossa, patatine rustiche', price: '€ 12,00' },
+            { cat: 'pizze', sub: 'pizze-tonde-rosse', name: 'NDUJIOTTA', desc: 'pomodoro, mozzarella campana DOP, tonno pinne gialle in olio EVO, cipolla rossa di Tropea, \'ndujia calabra DOP, origano', price: '€ 9,50' },
+            { cat: 'pizze', sub: 'pizze-tonde-rosse', name: 'TIZY PIZZA', desc: 'pomodoro, mozzarella, tonno, cipolla, gorgonzola, olive nere denocciolate, olio EVO, origano', price: '€ 10,00' },
+            { cat: 'pizze', sub: 'pizze-tonde-rosse', name: 'SALAM+NDUJIA+PAT', desc: '', price: '€ 8,50' },
+            { cat: 'pizze', sub: 'pizze-tonde-rosse', name: 'MIMMO\'S', desc: 'pomodoro, mozzarella, olio EVO, origano, tonno, cipolla rossa, pomodorini, peperoncino, olive verdi denocciolate', price: '€ 11,50' },
+            { cat: 'pizze', sub: 'pizze-tonde-rosse', name: 'BROOKLYN 2.0', desc: 'pomodoro, mozzarella, crudo, rucola, mozzarella fresca all\'uscita, scaglie di grana padano, pomodorini, patatine super croccanti, olio EVO, origano', price: '€ 12,50' },
+            { cat: 'pizze', sub: 'pizze-tonde-rosse', name: 'Italia', desc: 'pomodoro, mozzarella, acciughe, cipolla rossa di Tropea, olive nere denocciolate, pomodorini freschi, pesto di pistacchio, olio EVO, origano', price: '€ 12,00' },
+            { cat: 'pizze', sub: 'pizze-tonde-rosse', name: 'MICHAEL', desc: 'pomodoro, mozzarella, olio EVO, origano, salame piccante, olive nere denocciolate, ndujia casareccia, mozzarella di bufala campana', price: '€ 11,50' },
+            { cat: 'pizze', sub: 'pizze-tonde-rosse', name: 'SALSICCIA SPECIAL', desc: 'pomodoro, mozzarella, olio EVO, origano, salsiccia, funghi porcini, patatine super croccanti', price: '€ 11,00' },
+            { cat: 'pizze', sub: 'pizze-tonde-rosse', name: 'SALAME SPECIAL', desc: 'pomodoro, mozzarella, olio EVO, origano, salame piccante, melanzane grigliate, mozzarella di bufala campana DOP', price: '€ 10,00' },
+            { cat: 'pizze', sub: 'pizze-tonde-rosse', name: 'CROCCHETTOSA', desc: 'pomodoro, mozzarella, olio EVO, origano, salame piccante, ndujia casareccia, patatine super croccanti, crocchette di patate', price: '€ 12,00' },
+            { cat: 'pizze', sub: 'pizze-tonde-rosse', name: 'YLENIA', desc: 'pomodoro, mozzarella, olio EVO, origano, salame piccante, gorgonzola, olive verdi denocciolate', price: '€ 8,50' },
+
+            // ==================== PIZZE - AGGIUNTE BASE ====================
+            { cat: 'pizze', sub: 'pizze-aggiunte-base', name: 'AGGIUNTA COTTO', desc: 'Aggiunta su pizza', price: '€ 1,00', compact: true },
+            { cat: 'pizze', sub: 'pizze-aggiunte-base', name: 'SALAME AGGIUNTA', desc: 'Aggiunta su pizza', price: '€ 1,00', compact: true },
+            { cat: 'pizze', sub: 'pizze-aggiunte-base', name: 'AGGIUNTA PATATINE', desc: 'Aggiunta su pizza', price: '€ 1,00', compact: true },
+            { cat: 'pizze', sub: 'pizze-aggiunte-base', name: 'AGGIUNTA PANCETTA', desc: 'Aggiunta su pizza', price: '€ 1,00', compact: true },
+            { cat: 'pizze', sub: 'pizze-aggiunte-base', name: 'AGGIUNTA CRUDO IGP', desc: 'Aggiunta su pizza', price: '€ 2,00', compact: true },
+            { cat: 'pizze', sub: 'pizze-aggiunte-base', name: 'AGGIUNTA TONNO', desc: 'Aggiunta su pizza', price: '€ 2,00', compact: true },
+            { cat: 'pizze', sub: 'pizze-aggiunte-base', name: 'AGGIUNTA ACCIUGHE', desc: 'Aggiunta su pizza', price: '€ 2,00', compact: true },
+            { cat: 'pizze', sub: 'pizze-aggiunte-base', name: 'AGGIUNTA NDUJA', desc: 'Aggiunta su pizza', price: '€ 2,00', compact: true },
+            { cat: 'pizze', sub: 'pizze-aggiunte-base', name: 'AGGIUNTA FORMAGGIO', desc: 'Aggiunta su pizza', price: '€ 1,00', compact: true },
+            { cat: 'pizze', sub: 'pizze-aggiunte-base', name: 'AGGIUNTA BACON', desc: 'Aggiunta su pizza', price: '€ 1,50', compact: true },
+            { cat: 'pizze', sub: 'pizze-aggiunte-base', name: 'AGGIUNTA CHEDDAR', desc: 'Aggiunta su pizza', price: '€ 1,50', compact: true },
+            { cat: 'pizze', sub: 'pizze-aggiunte-base', name: 'AGGIUNTA VERDURA', desc: 'Aggiunta su pizza', price: '€ 1,00', compact: true },
+            { cat: 'pizze', sub: 'pizze-aggiunte-base', name: 'AGGIUNTA PISTACCHIO', desc: 'Aggiunta su pizza', price: '€ 1,50', compact: true },
+            { cat: 'pizze', sub: 'pizze-aggiunte-base', name: 'AGGIUNTA OLIVE NERE', desc: 'Aggiunta su pizza', price: '€ 1,00', compact: true },
+            { cat: 'pizze', sub: 'pizze-aggiunte-base', name: 'AGGIUNTA OLIVE VERDI', desc: 'Aggiunta su pizza', price: '€ 1,50', compact: true },
+
+            // ==================== PIZZE - AGGIUNTE SPECIAL ====================
+            { cat: 'pizze', sub: 'pizze-aggiunte-special', name: 'AGGIUNTA MOZ. BUFALA', desc: 'Aggiunta special su pizza', price: '€ 3,00', compact: true },
+            { cat: 'pizze', sub: 'pizze-aggiunte-special', name: 'AGGIUNTA F. PORCINI', desc: 'Aggiunta special su pizza', price: '€ 3,00', compact: true },
+            { cat: 'pizze', sub: 'pizze-aggiunte-special', name: 'AGGIUNT PAT RUSTICHE', desc: 'Aggiunta special su pizza', price: '€ 3,00', compact: true },
+            { cat: 'pizze', sub: 'pizze-aggiunte-special', name: 'CROCCHETTE DI PATATE', desc: 'Aggiunta special su pizza', price: '€ 3,00', compact: true },
+
+            // ==================== PIZZA DOLCE & BAMBINO ====================
+            { cat: 'pizze', sub: 'pizze-dolce-bambino', name: 'PIZZA ALLA NUTELLA', desc: 'Pizza dolce', price: '€ 8,00', badge: 'Dolce' },
+            { cat: 'pizze', sub: 'pizze-dolce-bambino', name: 'NUTELLA e PISTACCHIO', desc: 'Pizza dolce con crema Nutella e pistacchio', price: '€ 9,00', badge: 'Dolce' },
+            { cat: 'pizze', sub: 'pizze-dolce-bambino', name: 'MARGHERITA BABY', desc: 'Formato bambino', price: '€ 4,50', badge: 'Bambino' },
+            { cat: 'pizze', sub: 'pizze-dolce-bambino', name: 'FOCACCIA NDUJIA', desc: 'Sezione Pizza Bambino', price: '€ 6,00' },
+
+            // ==================== KEBAB - KEBAB ====================
+            { cat: 'kebab-panini', sub: 'kebab-principali', name: 'PANINO TURCHIA', desc: 'Kebab, pomodoro, iceberg, cipolla rossa di Tropea, ketchup, maionese, salsa yogurt, salsa piccante', price: '€ 5,00', badge: 'Classico' },
+            { cat: 'kebab-panini', sub: 'kebab-principali', name: 'PIATTO KEBAB COMPLETO', desc: '', price: '€ 8,00' },
+            { cat: 'kebab-panini', sub: 'kebab-principali', name: 'ARROTOLATO TURCHIA', desc: '', price: '€ 7,00' },
+            { cat: 'kebab-panini', sub: 'kebab-principali', name: 'KEBAB PICCOLA DI PORZ.', desc: '', price: '€ 5,00' },
+            { cat: 'kebab-panini', sub: 'kebab-principali', name: 'PORZ. KEBAB MEDIA', desc: '', price: '€ 8,00' },
+            { cat: 'kebab-panini', sub: 'kebab-principali', name: 'PORZ. KEBAB DOPPIA', desc: '', price: '€ 17,50', badge: 'Extra Large' },
+            { cat: 'kebab-panini', sub: 'kebab-principali', name: 'MAXI TURCHIA', desc: '', price: '€ 9,00', badge: 'Maxi' },
+
+            // ==================== KEBAB - AGGIUNTE ====================
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'BACON', desc: 'Aggiunta Kebab', price: '€ 1,00', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'CHEDDAR', desc: 'Aggiunta Kebab', price: '€ 1,00', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'PATATINE FRITTE', desc: 'Aggiunta Kebab', price: '€ 0,50', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'PATATINA RUGGINE', desc: 'Aggiunta Kebab', price: '€ 1,00', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'PATATINE PICCANTI', desc: 'Aggiunta Kebab', price: '€ 1,50', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'CROCCHETTE DI PATATE', desc: 'Aggiunta Kebab', price: '€ 1,50', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'CROCCHETTE ALLA CIPO', desc: 'Aggiunta Kebab', price: '€ 1,50', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'OLIO PICCANTE', desc: 'Aggiunta Kebab', price: '€ 0,50', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'SCAMORZA AFFUMICATA', desc: 'Aggiunta Kebab', price: '€ 1,00', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'MOZZARELLA', desc: 'Aggiunta Kebab', price: '€ 1,00', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'GORGONZOLA', desc: 'Aggiunta Kebab', price: '€ 1,00', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'MAIS', desc: 'Aggiunta Kebab', price: '€ 0,50', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'FUNGHI', desc: 'Aggiunta Kebab', price: '€ 0,50', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'MELANZANE', desc: 'Aggiunta Kebab', price: '€ 0,50', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'PEPERONI', desc: 'Aggiunta Kebab', price: '€ 0,50', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'EXTRA CARNE', desc: 'Aggiunta Kebab', price: '€ 3,00', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'NDUJIA', desc: 'Aggiunta Kebab', price: '€ 1,00', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'GRANA PADANO', desc: 'Aggiunta Kebab', price: '€ 1,00', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'TABASCO', desc: 'Aggiunta Kebab', price: '€ 0,50', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'MOZZARELLA DI BUFALA', desc: 'Aggiunta Kebab', price: '€ 1,50', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'RUCOLA', desc: 'Aggiunta Kebab', price: '€ 0,50', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'PATATINE x MAXI', desc: 'Aggiunta Maxi Kebab', price: '€ 1,00', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'MOZZARELLA x MAXI', desc: 'Aggiunta Maxi Kebab', price: '€ 1,50', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'BURRATA', desc: 'Aggiunta Kebab', price: '€ 2,00', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'EXTRA CARNE x MAXI', desc: 'Aggiunta Maxi Kebab', price: '€ 5,00', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'ANELLI di CIPOLLA', desc: 'Aggiunta Kebab', price: '€ 1,50', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'CHEDDR x MAXI', desc: 'Aggiunta Maxi Kebab', price: '€ 1,50', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'BACON x MAXI', desc: 'Aggiunta Maxi Kebab', price: '€ 1,50', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'RUSTICHE x MAXI', desc: 'Aggiunta Maxi Kebab', price: '€ 1,50', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'SOTTILETTA', desc: 'Aggiunta Kebab', price: '€ 1,00', compact: true },
+            { cat: 'kebab-panini', sub: 'kebab-aggiunte', name: 'OLIVA', desc: 'Aggiunta Kebab', price: '€ 0,50', compact: true },
+
+            // ==================== PANINI - CLASSICI ====================
+            { cat: 'kebab-panini', sub: 'panini-classici', name: 'CRUDO SPECIALE', desc: 'prosciutto crudo di Parma DOP, pomodoro, lattuga, mozzarella, maionese', price: '€ 5,00' },
+            { cat: 'kebab-panini', sub: 'panini-classici', name: 'COTTO SPECIALE', desc: 'cotto, pomodoro, lattuga, mozzarella, maionese', price: '€ 4,50' },
+            { cat: 'kebab-panini', sub: 'panini-classici', name: 'HOT DOG', desc: 'wurstel puro suino, patate, ketchup, maionese', price: '€ 4,00' },
+            { cat: 'kebab-panini', sub: 'panini-classici', name: 'NEW JERSEY', desc: 'cotoletta di pollo, iceberg, sottiletta, maionese', price: '€ 4,50' },
+            { cat: 'kebab-panini', sub: 'panini-classici', name: 'TONNO SPECIALE', desc: 'tonno premium pinna gialla, pomodoro, iceberg, mozzarella fresca, maionese', price: '€ 5,00' },
+            { cat: 'kebab-panini', sub: 'panini-classici', name: 'CORDON BLEU', desc: '2 mini cordon bleu con ripieno di prosciutto cotto e formaggio in panatura croccante, iceberg, pomodoro, maionese', price: '€ 5,00' },
+            { cat: 'kebab-panini', sub: 'panini-classici', name: 'SPECIALE ROTOLO DI COTTO', desc: 'arrotolato con prosciutto cotto Premium, pomodoro, iceberg, mozzarella fresca, maionese', price: '€ 6,00' },
+
+            // ==================== PANINI - EXTRA, VUOTO & DOLCI ====================
+            { cat: 'kebab-panini', sub: 'panini-extra', name: 'HAMBURGER+POMOD+ICEB', desc: 'hamburger vitello, pomodoro, iceberg, ketchup, maionese', price: '€ 7,00' },
+            { cat: 'kebab-panini', sub: 'panini-extra', name: 'HAMBURGER + PATATINA', desc: 'hamburger vitello, patatine, ketchup, maionese', price: '€ 7,00' },
+            { cat: 'kebab-panini', sub: 'panini-extra', name: 'HAMBURGER PLUS', desc: 'hamburger di vitello, patatine super croccanti, sottiletta, ketchup, maionese', price: '€ 7,50' },
+            { cat: 'kebab-panini', sub: 'panini-extra', name: 'VALENCIA', desc: 'pancetta arrotolata casereccia, scamorza affumicata, pomodoro, iceberg, maionese', price: '€ 4,50' },
+            { cat: 'kebab-panini', sub: 'panini-extra', name: 'LOGBY', desc: 'pancetta arrotolata casereccia, scamorza affumicata, patatine, funghi, maionese', price: '€ 4,50' },
+            { cat: 'kebab-panini', sub: 'panini-extra', name: 'PANCETTA SPECIALE', desc: 'pancetta casereccia arrotolata, pomodoro, iceberg, mozzarella, maionese', price: '€ 5,00' },
+            { cat: 'kebab-panini', sub: 'panini-extra', name: 'SPECIALE NEW JERSEY', desc: 'cotoletta di pollo, pomodoro, iceberg, cheddar, maionese e tabasco', price: '€ 5,50' },
+            { cat: 'kebab-panini', sub: 'panini-extra', name: 'HAMBURGER SPECIALE', desc: 'hamburger di vitello, patatine super croccanti, formaggio cheddar, bacon croccante, ketchup e maionese', price: '€ 9,00', badge: 'Top Burger' },
+            { cat: 'kebab-panini', sub: 'panini-extra', name: 'AMBURGO+POM+ICEB+PAT', desc: 'hamburger di vitello, pomodoro a fette, iceberg, patatine super croccanti, ketchup, maionese', price: '€ 8,00' },
+            { cat: 'kebab-panini', sub: 'panini-extra', name: 'HOT DOG SPECIALE', desc: 'wurstel, patatine rustiche con la buccia, ketchup, maionese', price: '€ 5,00' },
+            { cat: 'kebab-panini', sub: 'panini-extra', name: 'NUOVO GREGGIO', desc: 'prosciutto crudo DOP, pomodoro, rucola, cipolla, mozzarella, patatine, maionese', price: '€ 7,00' },
+            { cat: 'kebab-panini', sub: 'panini-extra', name: 'POLLO SPECIALE', desc: 'hamburger di pollo croccante (croccante), patatine, cheddar, barbecue e maionese', price: '€ 7,00' },
+            { cat: 'kebab-panini', sub: 'panini-extra', name: 'POLLO CROCCANTE', desc: 'hamburger croccante di pollo, pomodoro, iceberg, patatine supercroccanti, scamorza affumicata, bacon piastrato, maionese e barbecue', price: '€ 8,50' },
+            { cat: 'kebab-panini', sub: 'panini-extra', name: 'CORDON BLEU PLUS', desc: '3 mini cordon bleu con ripieno di prosciutto cotto e formaggio in panatura croccante, patatine super cruncy, sottiletta, ketchup e maionese', price: '€ 8,50' },
+            { cat: 'kebab-panini', sub: 'panini-extra', name: 'POLLO CON CIPOLLA', desc: 'hamburger croccante di pollo croccante, anelli di cipolla dorata, formaggio cheddar filante, patatine super croccanti, iceberg, maionese al pepe nero, barbecue', price: '€ 9,00' },
+            { cat: 'kebab-panini', sub: 'panini-extra', name: 'TONNO SPECIALE PIÙ', desc: 'tonno, pomodoro, rucola, mozzarella, maionese al pepe nero', price: '€ 5,50' },
+            { cat: 'kebab-panini', sub: 'panini-extra', name: 'HAMB DOPPIO', desc: 'doppio hamburger nel panino', price: '€ 5,00' },
+            { cat: 'kebab-panini', sub: 'panini-extra', name: 'SEMPLICEMENTE PROSCIUTTO', desc: 'hamburger di vitello piastrato, ketchup, maionese', price: '€ 6,00' },
+            { cat: 'kebab-panini', sub: 'panini-extra', name: 'più controllo (Panino Vuoto)', desc: 'Panini - Vuoto', price: '€ 1,00' },
+            { cat: 'kebab-panini', sub: 'panini-extra', name: 'PANINO CON NUTELLA', desc: 'Panini Dolci', price: '€ 4,00', badge: 'Dolce' },
+
+            // ==================== ROSTICCERIA - ARANCINI, CALZONI & OLIVE ====================
+            { cat: 'rosticceria', sub: 'rosticceria-arancini', name: 'RAGU ARANCINO MAXI', desc: 'arancino 200gr. con pomodoro, ragù di vitello, piselli, mozzarella', price: '€ 2,00' },
+            { cat: 'rosticceria', sub: 'rosticceria-arancini', name: 'ARANCINO \'NDUJA MAXI', desc: 'arancino con cuore di nduja e mozzarella', price: '€ 2,50', badge: 'Piccante' },
+            { cat: 'rosticceria', sub: 'rosticceria-arancini', name: 'CALZONE FRITTO (Rosticceria)', desc: 'Calzone fritto dorato', price: '€ 2,50' },
+            { cat: 'rosticceria', sub: 'rosticceria-arancini', name: 'CALZONE FRITTO (Grande)', desc: 'pomodoro, mozzarella', price: '€ 4,50' },
+            { cat: 'rosticceria', sub: 'rosticceria-arancini', name: 'ASCOLANO', desc: '5 olive ripiene all\'ascolana dorate', price: '€ 2,50' },
+
+            // ==================== ROSTICI - CROCCHETTE & CIPOLLA ====================
+            { cat: 'rosticceria', sub: 'rosticceria-crocchette', name: 'CROCCHETTE MIGNON', desc: '5 crocchette di patate in panatura croccante', price: '€ 2,00' },
+            { cat: 'rosticceria', sub: 'rosticceria-crocchette', name: 'CIPOLLA CROCCANTE', desc: '4 triangoloni di crocchette di patate delicatamene aromatizzati alla cipolla bianca', price: '€ 2,00' },
+            { cat: 'rosticceria', sub: 'rosticceria-crocchette', name: '\'Nduja alle crocchette', desc: '5 sfiziose crocchette di patate ripiene di nduja calabrese PICCANTI', price: '€ 3,50', badge: 'Piccante' },
+            { cat: 'rosticceria', sub: 'rosticceria-crocchette', name: 'FRITTELLE NDUJA', desc: '6 frittelle con nduja calabrese simil zeppoline', price: '€ 2,50', badge: 'Piccante' },
+            { cat: 'rosticceria', sub: 'rosticceria-crocchette', name: 'ANELLI DI CIPOLLA', desc: 'n. 10 deliziosi anelli di cipolla con doratura croccante', price: '€ 3,00' },
+
+            // ==================== ROSTICCERIA - POLLO & FORMAGGIO FRITTO ====================
+            { cat: 'rosticceria', sub: 'rosticceria-pollo', name: 'BASTONCINI POLLO', desc: '5 sticks pollo in pastella', price: '€ 2,00' },
+            { cat: 'rosticceria', sub: 'rosticceria-pollo', name: 'POLLO PICCANTE 250 gr.', desc: '250 gr. di filetti di pollo in panatura croccante, aromatizzi e piacevolmente piccanti', price: '€ 5,00', badge: 'Piccante' },
+            { cat: 'rosticceria', sub: 'rosticceria-pollo', name: 'PEPITE DI POLLO', desc: '5 pepite di petto di pollo in panatura croccante', price: '€ 2,00' },
+            { cat: 'rosticceria', sub: 'rosticceria-pollo', name: 'POLLO FRITTO', desc: '6 pezzi (alette e coscette) di pollo croccanti fritti leggermente piccanti', price: '€ 5,00' },
+            { cat: 'rosticceria', sub: 'rosticceria-pollo', name: 'CHIPS DI POLLO', desc: '8 dischi di mini-cotolette di pollo croccanti', price: '€ 3,00' },
+            { cat: 'rosticceria', sub: 'rosticceria-pollo', name: 'Nuggets piccanti', desc: '5 nuggets di pollo piccanti', price: '€ 3,00', badge: 'Piccante' },
+            { cat: 'rosticceria', sub: 'rosticceria-pollo', name: 'CORDON MINI', desc: '1 mini cordon bleu', price: '€ 2,00' },
+            { cat: 'rosticceria', sub: 'rosticceria-pollo', name: 'ANELLI DI POLLO', desc: '6 anelli di pollo aromatizzati', price: '€ 3,00' },
+            { cat: 'rosticceria', sub: 'rosticceria-pollo', name: 'CHEDDAR CROCCANTE', desc: '5 bocconcini di cheddar panati con jalapeno leggermente speziati', price: '€ 2,00' },
+            { cat: 'rosticceria', sub: 'rosticceria-pollo', name: 'GOUDA CROCCANTE', desc: '5 bocconcini gouda con panatura croccante ai Corn Flakes', price: '€ 2,00' },
+            { cat: 'rosticceria', sub: 'rosticceria-pollo', name: 'FORMAGGIO CALDO', desc: 'invotino in panatura croccante di formaggio Philadelphia avvolto nell\'jalapeno', price: '€ 1,00' },
+            { cat: 'rosticceria', sub: 'rosticceria-pollo', name: 'NACHOS AL CHEDDAR', desc: '5 triangolini di squisito formaggio cheddar avvolti in croccanti tortillas di mais', price: '€ 2,50' },
+            { cat: 'rosticceria', sub: 'rosticceria-pollo', name: 'ANELLI DI PANCETTA', desc: '5 sfiziosissimi anelli di delicato formaggio gouda al bacon', price: '€ 3,00' },
+            { cat: 'rosticceria', sub: 'rosticceria-pollo', name: 'BASTONCINI DI MOZZARELLA', desc: '5 bastoncini filanti di mozzarella in panatura croccante', price: '€ 2,50' },
+
+            // ==================== ROSTICI - PATATINA & AGGIUNTE ====================
+            { cat: 'rosticceria', sub: 'rosticceria-patatine', name: 'PATATINE PICCOLE', desc: 'Porzione piccola patatine fritte', price: '€ 3,00' },
+            { cat: 'rosticceria', sub: 'rosticceria-patatine', name: 'PATATINE MEDIE', desc: 'Porzione media patatine fritte', price: '€ 4,00' },
+            { cat: 'rosticceria', sub: 'rosticceria-patatine', name: 'PATATINE GRANDI', desc: 'Porzione grande patatine fritte', price: '€ 6,00' },
+            { cat: 'rosticceria', sub: 'rosticceria-patatine', name: 'FAMIGLIA PATATINE', desc: '5 porzioni di patatine super croccanti', price: '€ 8,50', badge: 'Famiglia' },
+            { cat: 'rosticceria', sub: 'rosticceria-patatine', name: 'RUSTICHE PICCOLE', desc: 'Porzione piccola patatine rustiche con la buccia', price: '€ 4,00' },
+            { cat: 'rosticceria', sub: 'rosticceria-patatine', name: 'RUSTICHE MEDIE', desc: 'Porzione media patatine rustiche con la buccia', price: '€ 5,00' },
+            { cat: 'rosticceria', sub: 'rosticceria-patatine', name: 'RUSTICHE GRANDI', desc: 'Porzione grande patatine rustiche con la buccia', price: '€ 8,00' },
+            { cat: 'rosticceria', sub: 'rosticceria-patatine', name: 'FAMIGLIA RUSTICHE', desc: '5 porzioni di croccanti patatine rustiche con la buccia', price: '€ 13,50', badge: 'Famiglia' },
+            { cat: 'rosticceria', sub: 'rosticceria-patatine', name: 'SPICCHI PICCANTI GRA', desc: 'Porzione grande spicchi piccanti', price: '€ 10,00', badge: 'Piccante' },
+            { cat: 'rosticceria', sub: 'rosticceria-patatine', name: 'PORZ. SOLO WURSTEL', desc: 'Porzione di soli wurstel', price: '€ 3,00' },
+            { cat: 'rosticceria', sub: 'rosticceria-patatine', name: '+WURSTEL PICC/MEDIA', desc: 'Aggiunta su patatine piccole/medie', price: '€ 0,50', compact: true },
+            { cat: 'rosticceria', sub: 'rosticceria-patatine', name: '+WURSTEL PORZ GRANDE', desc: 'Aggiunta su patatine grandi', price: '€ 1,00', compact: true },
+            { cat: 'rosticceria', sub: 'rosticceria-patatine', name: '+FAMIGLIA WURSTEL PZ', desc: 'Aggiunta su porzione famiglia', price: '€ 1,50', compact: true },
+            { cat: 'rosticceria', sub: 'rosticceria-patatine', name: '+BACON PICC/MEDIA', desc: 'Aggiunta su patatine piccole/medie', price: '€ 1,00', compact: true },
+            { cat: 'rosticceria', sub: 'rosticceria-patatine', name: '+PORZ GRANDE CON PANCETTA', desc: 'Aggiunta su patatine grandi', price: '€ 1,50', compact: true },
+            { cat: 'rosticceria', sub: 'rosticceria-patatine', name: '+FAMIGLIA DI PORZ CON PANCETTA', desc: 'Aggiunta su porzione famiglia', price: '€ 2,00', compact: true },
+            { cat: 'rosticceria', sub: 'rosticceria-patatine', name: '+CHEDDAR PICC/MEDIA', desc: 'Aggiunta su patatine piccole/medie', price: '€ 1,00', compact: true },
+            { cat: 'rosticceria', sub: 'rosticceria-patatine', name: '+CHEDDAR PORZ GRANDE', desc: 'Aggiunta su patatine grandi', price: '€ 1,50', compact: true },
+            { cat: 'rosticceria', sub: 'rosticceria-patatine', name: '+FAMIGLIA CHEDDAR PORZ', desc: 'Aggiunta su porzione famiglia', price: '€ 2,00', compact: true },
+            { cat: 'rosticceria', sub: 'rosticceria-patatine', name: '+MOZZARELLA PICC/MED', desc: 'Aggiunta su patatine piccole/medie', price: '€ 1,00', compact: true },
+            { cat: 'rosticceria', sub: 'rosticceria-patatine', name: '+MOZZARELLA PZ GRAND', desc: 'Aggiunta su patatine grandi', price: '€ 1,50', compact: true },
+            { cat: 'rosticceria', sub: 'rosticceria-patatine', name: '+MOZZARELLA PZ FAMIL', desc: 'Aggiunta su porzione famiglia', price: '€ 2,00', compact: true },
+            { cat: 'rosticceria', sub: 'rosticceria-patatine', name: '+CIPOLLA PICC/MEDIA', desc: 'Aggiunta su patatine piccole/medie', price: '€ 0,50', compact: true },
+            { cat: 'rosticceria', sub: 'rosticceria-patatine', name: '+KEBAB', desc: 'Aggiunta kebab su patatine', price: '€ 2,50', compact: true },
+
+            // ==================== DOLCI - CREPES ====================
+            { cat: 'salse-dolci', sub: 'dolci-crepes', name: 'NUTELLA', desc: 'Crepes calda alla Nutella', price: '€ 4,00', badge: 'Dolce' },
+            { cat: 'salse-dolci', sub: 'dolci-crepes', name: 'BUENO', desc: 'Crepes calda alla crema Kinder Bueno', price: '€ 4,00', badge: 'Dolce' },
+            { cat: 'salse-dolci', sub: 'dolci-crepes', name: 'NUTELLA & BUENO', desc: 'Crepes calda con Nutella e crema Bueno', price: '€ 4,50', badge: 'Dolce' },
+
+            // ==================== SALSE - SALSE IN CIOTOLA ====================
+            { cat: 'salse-dolci', sub: 'salse-ciotola', name: 'BARBECUE', desc: 'Salsa in ciotola', price: '€ 0,50', compact: true },
+            { cat: 'salse-dolci', sub: 'salse-ciotola', name: 'BARBECUE AL WISKY', desc: 'barbecue con leggero gusto di whisky Jack Daniel\'s', price: '€ 1,00', compact: true },
+            { cat: 'salse-dolci', sub: 'salse-ciotola', name: 'BBQ alla NDUJA', desc: 'Salsa in ciotola', price: '€ 1,00', compact: true },
+            { cat: 'salse-dolci', sub: 'salse-ciotola', name: 'BBQ MIELE E PICCANTE', desc: 'Salsa in ciotola', price: '€ 1,00', compact: true },
+            { cat: 'salse-dolci', sub: 'salse-ciotola', name: 'KETCHUP', desc: 'Salsa in ciotola', price: '€ 0,50', compact: true },
+            { cat: 'salse-dolci', sub: 'salse-ciotola', name: 'MAIONESE', desc: 'Salsa in ciotola', price: '€ 0,50', compact: true },
+            { cat: 'salse-dolci', sub: 'salse-ciotola', name: 'MAIONESE AI PEPERONI', desc: 'maionese ai peperoni grigliati', price: '€ 0,50', compact: true },
+            { cat: 'salse-dolci', sub: 'salse-ciotola', name: 'MAIONESE AL BACON', desc: 'maionese aromatizzata al bacon affumicato', price: '€ 0,50', compact: true },
+            { cat: 'salse-dolci', sub: 'salse-ciotola', name: 'PEPATA MAIONESE', desc: 'maionese arricchita da pepe nero', price: '€ 0,50', compact: true },
+            { cat: 'salse-dolci', sub: 'salse-ciotola', name: 'MARMELLATA ALBICOCCA', desc: 'Salsa in ciotola', price: '€ 0,50', compact: true },
+            { cat: 'salse-dolci', sub: 'salse-ciotola', name: 'MARMELLATA PICCANTE', desc: 'Salsa in ciotola', price: '€ 1,00', compact: true },
+            { cat: 'salse-dolci', sub: 'salse-ciotola', name: 'MIEE', desc: 'Salsa in ciotola', price: '€ 0,50', compact: true },
+            { cat: 'salse-dolci', sub: 'salse-ciotola', name: 'SALSA AI CETRIOLINI', desc: 'Salsa in ciotola', price: '€ 0,50', compact: true },
+            { cat: 'salse-dolci', sub: 'salse-ciotola', name: 'SALSA CHEDDAR', desc: 'Salsa in ciotola', price: '€ 0,50', compact: true },
+            { cat: 'salse-dolci', sub: 'salse-ciotola', name: 'COCKTAIL SALSA', desc: 'Salsa in ciotola', price: '€ 0,50', compact: true },
+            { cat: 'salse-dolci', sub: 'salse-ciotola', name: 'SALSA MESSICANA', desc: 'Salsa in ciotola', price: '€ 1,00', compact: true },
+            { cat: 'salse-dolci', sub: 'salse-ciotola', name: 'SALSA PICCANTE', desc: 'Salsa in ciotola', price: '€ 0,50', compact: true },
+            { cat: 'salse-dolci', sub: 'salse-ciotola', name: 'SALSA PEPERONCINO DOLCE', desc: 'Salsa in ciotola', price: '€ 1,00', compact: true },
+            { cat: 'salse-dolci', sub: 'salse-ciotola', name: 'SALSA YOGURT', desc: 'Salsa in ciotola', price: '€ 0,50', compact: true },
+
+            // ==================== BIBITE - ANALCOLICHE ====================
+            { cat: 'bibite-bar', sub: 'bibite-analcoliche', name: 'ACQUA FRIZZANTE', desc: 'Analcolica', price: '€ 1,00', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-analcoliche', name: 'ACQUA NATURALE', desc: 'Analcolica', price: '€ 1,00', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-analcoliche', name: 'BERGOTTO', desc: 'Analcolica', price: '€ 2,50', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-analcoliche', name: 'CINOTTO', desc: 'Analcolica', price: '€ 2,00', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-analcoliche', name: 'COCA 00 ORO', desc: 'Analcolica', price: '€ 2,50', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-analcoliche', name: 'COCA COLA', desc: 'Analcolica', price: '€ 2,00', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-analcoliche', name: 'COCA COLA VETRO 33cl', desc: 'Bottiglia in vetro 33cl', price: '€ 2,50', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-analcoliche', name: 'COCA COLA ZERO', desc: 'Analcolica', price: '€ 2,00', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-analcoliche', name: 'COCA GHIACCIO&LIMONE', desc: 'Analcolica', price: '€ 2,50', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-analcoliche', name: 'ESTATE LIMON', desc: 'Analcolica', price: '€ 2,50', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-analcoliche', name: 'ESTHE PESCA', desc: 'Analcolica', price: '€ 2,50', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-analcoliche', name: 'FANTA', desc: 'Analcolica', price: '€ 2,00', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-analcoliche', name: 'PEPSI', desc: 'Analcolica', price: '€ 2,00', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-analcoliche', name: 'SCHWEPPES LIMON', desc: 'Analcolica', price: '€ 2,50', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-analcoliche', name: 'SCHWEPPES TONICA', desc: 'Analcolica', price: '€ 2,50', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-analcoliche', name: 'SPRITE', desc: 'Analcolica', price: '€ 2,00', compact: true },
+
+            // ==================== BIBITE - BIRRE ====================
+            { cat: 'bibite-bar', sub: 'bibite-birre', name: 'CORONA', desc: 'Birra', price: '€ 3,50', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-birre', name: 'DREHER', desc: 'Birra', price: '€ 1,50', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-birre', name: 'DREHER LIMON', desc: 'Birra', price: '€ 2,50', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-birre', name: 'HEINEKEN', desc: 'Birra', price: '€ 2,50', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-birre', name: 'ICHNUSA non filtrata', desc: 'Birra', price: '€ 3,00', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-birre', name: 'MENABREA BIONDA', desc: 'Birra', price: '€ 3,50', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-birre', name: 'MENABREA ROSSA', desc: 'Birra', price: '€ 4,00', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-birre', name: 'NASTRO AZZURRO', desc: 'Birra', price: '€ 2,50', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-birre', name: 'RAFFO GREZZA 33cl', desc: '33 cl', price: '€ 3,50', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-birre', name: 'RAFFO GREZZA 45cl', desc: '45 cl', price: '€ 4,50', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-birre', name: 'RAFFO ORIGINAL', desc: 'Birra', price: '€ 2,50', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-birre', name: 'STELLA ARTOIS', desc: 'Birra', price: '€ 3,00', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-birre', name: 'INQUILINO', desc: 'Birra', price: '€ 4,00', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-birre', name: 'TUBORG', desc: 'Birra', price: '€ 2,00', compact: true },
+
+            // ==================== BIBITE - ALCOLICI & CAFFÈ ====================
+            { cat: 'bibite-bar', sub: 'bibite-alcolici-caffe', name: 'AMARO DEL CAPO', desc: 'Alcolici', price: '€ 3,00', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-alcolici-caffe', name: 'GRAPPA BIANCA', desc: 'grappa bianca Candolini', price: '€ 3,00', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-alcolici-caffe', name: 'LIMONCE\'', desc: 'Alcolici', price: '€ 3,00', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-alcolici-caffe', name: 'AMARO JAGERMEISTER', desc: 'Alcolici', price: '€ 3,00', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-alcolici-caffe', name: '903 BARRICATA', desc: 'Alcolici', price: '€ 3,50', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-alcolici-caffe', name: 'ROMANI AMARO', desc: 'Alcolici', price: '€ 3,00', compact: true },
+            { cat: 'bibite-bar', sub: 'bibite-alcolici-caffe', name: 'ESPRESSO', desc: 'Caffè', price: '€ 1,00', compact: true }
+        ];
+
+        // Aggiorna conteggi reali nei tab
+        document.getElementById('count-all').textContent = fullMenu.length;
+        menuStructure.forEach(cat => {
+            const countEl = document.getElementById(`count-${cat.id}`);
+            if (countEl) {
+                countEl.textContent = fullMenu.filter(item => item.cat === cat.id).length;
+            }
+        });
+
+        let activeCategory = 'all';
+        let activeSubcategory = 'all';
+        let currentSearch = '';
+
+        // Funzione stile badge
+        function getBadgeHTML(badgeText) {
+            if (!badgeText) return '';
+            let colorClasses = 'bg-amberwarm-400/15 text-amberwarm-400 border-amberwarm-400/40';
+            if (badgeText === 'Piccante') {
+                colorClasses = 'bg-ember-600/20 text-ember-400 border-ember-500/40';
+            } else if (badgeText === 'Bambino' || badgeText === 'Dolce') {
+                colorClasses = 'bg-emerald-500/20 text-emerald-400 border-emerald-500/40';
+            } else if (badgeText === 'Top Casa' || badgeText === 'Specialità' || badgeText === 'Maxi Pala' || badgeText === 'Top Burger') {
+                colorClasses = 'bg-ember-600 text-white border-ember-500';
+            }
+            return `<span class="inline-block text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full border ${colorClasses}">${badgeText}</span>`;
+        }
+
+        // Renderizza le pillole delle sottocategorie quando si sceglie una macro-categoria
+        function renderSubcategoryBar() {
+            const subBar = document.getElementById('subcategory-bar');
+            if (activeCategory === 'all') {
+                subBar.classList.add('hidden');
+                subBar.classList.remove('flex');
+                subBar.innerHTML = '';
+                return;
+            }
+
+            const currentCatObj = menuStructure.find(c => c.id === activeCategory);
+            if (!currentCatObj) return;
+
+            subBar.classList.remove('hidden');
+            subBar.classList.add('flex');
+
+            const allPillClass = activeSubcategory === 'all'
+                ? 'bg-amberwarm-400 text-slateboard-950 font-extrabold shadow'
+                : 'bg-slateboard-900 text-zinc-300 hover:bg-slateboard-800 border border-zinc-700 font-semibold';
+
+            let pillsHtml = `
+                <button onclick="selectSubcategory('all')" class="px-3.5 py-2 rounded-lg text-xs uppercase tracking-wider transition-all ${allPillClass}">
+                    Tutte (${currentCatObj.title})
+                </button>
+            `;
+
+            currentCatObj.subcategories.forEach(sub => {
+                const subCount = fullMenu.filter(item => item.sub === sub.id).length;
+                const isSelected = activeSubcategory === sub.id;
+                const pillClass = isSelected
+                    ? 'bg-amberwarm-400 text-slateboard-950 font-extrabold shadow'
+                    : 'bg-slateboard-900 text-zinc-300 hover:bg-slateboard-800 border border-zinc-700 font-semibold';
+
+                pillsHtml += `
+                    <button onclick="selectSubcategory('${sub.id}')" class="px-3.5 py-2 rounded-lg text-xs tracking-wide transition-all ${pillClass}">
+                        ${sub.title} <span class="opacity-75">(${subCount})</span>
+                    </button>
+                `;
+            });
+
+            subBar.innerHTML = pillsHtml;
+        }
+
+        function selectSubcategory(subId) {
+            activeSubcategory = subId;
+            renderSubcategoryBar();
+            renderFullMenu();
+        }
+
+        // Renderizza tutte le sezioni e sottocategorie del menù
+        function renderFullMenu() {
+            const container = document.getElementById('menu-sections-container');
+            const query = currentSearch.trim().toLowerCase();
+
+            const visibleMacroCategories = menuStructure.filter(cat => activeCategory === 'all' || cat.id === activeCategory);
+
+            let htmlOutput = '';
+            let totalMatchedItems = 0;
+
+            visibleMacroCategories.forEach(macroCat => {
+                const visibleSubcategories = macroCat.subcategories.filter(sub =>
+                    activeCategory === 'all' || activeSubcategory === 'all' || sub.id === activeSubcategory
+                );
+
+                visibleSubcategories.forEach(subCat => {
+                    const itemsInSub = fullMenu.filter(item => {
+                        const matchesSub = item.sub === subCat.id;
+                        const matchesQuery = !query ||
+                            item.name.toLowerCase().includes(query) ||
+                            (item.desc && item.desc.toLowerCase().includes(query));
+                        return matchesSub && matchesQuery;
+                    });
+
+                    if (itemsInSub.length > 0) {
+                        totalMatchedItems += itemsInSub.length;
+                        const isCompactGrid = itemsInSub[0].compact === true;
+
+                        htmlOutput += `
+                            <div class="space-y-5">
+                                <!-- Intestazione Sottocategoria -->
+                                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3.5 border-b border-zinc-800">
+                                    <div class="flex items-center gap-3.5">
+                                        <div class="w-10 h-10 rounded-xl bg-slateboard-900 border border-zinc-800 text-amberwarm-400 flex items-center justify-center text-base shrink-0">
+                                            <i class="fa-solid ${macroCat.icon}"></i>
+                                        </div>
+                                        <div>
+                                            <h3 class="font-display text-2xl sm:text-3xl font-bold text-white uppercase tracking-wide">${subCat.title}</h3>
+                                            <p class="text-xs sm:text-sm text-zinc-400">${subCat.subtitle}</p>
+                                        </div>
+                                    </div>
+                                    <span class="text-xs font-semibold text-zinc-500 uppercase tracking-wider self-start sm:self-center">
+                                        ${itemsInSub.length} voci
+                                    </span>
+                                </div>
+
+                                <!-- Griglia Voci -->
+                                <div class="${isCompactGrid ? 'grid sm:grid-cols-2 lg:grid-cols-3 gap-3' : 'grid md:grid-cols-2 gap-4'}">
+                                    ${itemsInSub.map(item => isCompactGrid ? `
+                                        <div class="bg-slateboard-900/90 hover:bg-slateboard-900 px-4 py-3.5 rounded-xl border border-zinc-800/90 hover:border-amberwarm-400/40 transition-all flex items-center justify-between gap-3">
+                                            <div class="min-w-0">
+                                                <h4 class="font-display text-base font-bold text-white tracking-wide truncate">${item.name}</h4>
+                                                ${item.desc ? `<p class="text-xs text-zinc-400 truncate">${item.desc}</p>` : ''}
+                                            </div>
+                                            <span class="font-display text-lg font-bold text-amberwarm-400 shrink-0">${item.price}</span>
+                                        </div>
+                                    ` : `
+                                        <div class="bg-slateboard-900/90 hover:bg-slateboard-900 p-5 rounded-2xl border border-zinc-800/90 hover:border-amberwarm-400/40 transition-all flex items-start justify-between gap-4">
+                                            <div class="space-y-1.5">
+                                                <div class="flex flex-wrap items-center gap-2">
+                                                    <h4 class="font-display text-lg sm:text-xl font-bold text-white tracking-wide">${item.name}</h4>
+                                                    ${getBadgeHTML(item.badge)}
+                                                </div>
+                                                ${item.desc ? `<p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">${item.desc}</p>` : ''}
+                                            </div>
+                                            <div class="shrink-0 text-right">
+                                                <span class="font-display text-xl sm:text-2xl font-bold text-amberwarm-400 block">${item.price}</span>
+                                            </div>
+                                        </div>
+                                    `).join('')}
+                                </div>
+                            </div>
+                        `;
+                    }
+                });
+            });
+
+            if (totalMatchedItems === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-16 px-4 bg-slateboard-900 rounded-3xl border border-zinc-800 space-y-3">
+                        <div class="w-14 h-14 rounded-2xl bg-slateboard-800 text-zinc-400 flex items-center justify-center mx-auto text-2xl">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+                        <h3 class="font-display text-2xl font-bold text-white uppercase">Nessun risultato trovato</h3>
+                        <p class="text-sm text-zinc-400">Non abbiamo trovato piatti corrispondenti a "<span class="text-white font-semibold">${currentSearch}</span>".</p>
+                        <button onclick="resetFilters()" class="mt-2 inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-ember-600 hover:bg-ember-500 text-white text-xs font-bold uppercase tracking-wider">
+                            Mostra tutto il menù
+                        </button>
+                    </div>
+                `;
+            } else {
+                container.innerHTML = htmlOutput;
+            }
+        }
+
+        // Gestione Click sui Tab Macro-Categoria
+        document.querySelectorAll('.cat-tab').forEach(tab => {
+            tab.addEventListener('click', () => {
+                document.querySelectorAll('.cat-tab').forEach(t => {
+                    t.classList.remove('bg-ember-600', 'text-white', 'shadow-md');
+                    t.classList.add('bg-slateboard-900', 'text-zinc-300', 'border', 'border-zinc-800');
+                });
+                tab.classList.remove('bg-slateboard-900', 'text-zinc-300', 'border', 'border-zinc-800');
+                tab.classList.add('bg-ember-600', 'text-white', 'shadow-md');
+
+                activeCategory = tab.getAttribute('data-category');
+                activeSubcategory = 'all';
+                renderSubcategoryBar();
+                renderFullMenu();
+            });
+        });
+
+        // Gestione Barra di Ricerca
+        const searchInput = document.getElementById('menu-search');
+        const clearBtn = document.getElementById('clear-search-btn');
+
+        searchInput.addEventListener('input', (e) => {
+            currentSearch = e.target.value;
+            clearBtn.classList.toggle('hidden', currentSearch.length === 0);
+            renderFullMenu();
+        });
+
+        clearBtn.addEventListener('click', () => {
+            searchInput.value = '';
+            currentSearch = '';
+            clearBtn.classList.add('hidden');
+            renderFullMenu();
+        });
+
+        function resetFilters() {
+            searchInput.value = '';
+            currentSearch = '';
+            clearBtn.classList.add('hidden');
+            activeCategory = 'all';
+            activeSubcategory = 'all';
+            document.querySelectorAll('.cat-tab').forEach((t, idx) => {
+                if (idx === 0) {
+                    t.classList.remove('bg-slateboard-900', 'text-zinc-300', 'border', 'border-zinc-800');
+                    t.classList.add('bg-ember-600', 'text-white', 'shadow-md');
+                } else {
+                    t.classList.remove('bg-ember-600', 'text-white', 'shadow-md');
+                    t.classList.add('bg-slateboard-900', 'text-zinc-300', 'border', 'border-zinc-800');
+                }
+            });
+            renderSubcategoryBar();
+            renderFullMenu();
+        }
+
+        // Toggle Menu Mobile
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileIcon = document.getElementById('mobile-menu-icon');
+
+        mobileBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            mobileMenu.classList.toggle('hidden', !isHidden);
+            mobileIcon.classList.toggle('fa-bars', !isHidden);
+            mobileIcon.classList.toggle('fa-xmark', isHidden);
+        });
+
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                mobileIcon.classList.add('fa-bars');
+                mobileIcon.classList.remove('fa-xmark');
+            });
+        });
+
+        // Render iniziale al caricamento
+        renderSubcategoryBar();
+        renderFullMenu();
+    </script>
+</body>
+</html>
